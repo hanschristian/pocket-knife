@@ -1,0 +1,1953 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Pocket Knife\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: es_ES\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: pocket-knife\n"
+
+#. Plugin Name of the plugin
+#: pocket-knife.php
+msgid "Pocket Knife"
+msgstr "Pocket Knife"
+
+#. Description of the plugin
+#: pocket-knife.php
+msgid "The functions a blog needs in a single, light plugin: custom taxonomies, view counter, share buttons, related posts, table of contents, galleries, widgets, maintenance page and more. Switch on only what you use."
+msgstr "Las funciones que necesita un blog en un solo plugin ligero: taxonomías personalizadas, contador de visitas, botones de compartir, artículos relacionados, tabla de contenidos, galerías, widgets, página de mantenimiento y más. Activa solo lo que uses."
+
+#. Author of the plugin
+#: pocket-knife.php
+msgid "hanschristian"
+msgstr "hanschristian"
+
+#. Author URI of the plugin
+#: pocket-knife.php
+msgid "https://profiles.wordpress.org/hanschristian/"
+msgstr "https://profiles.wordpress.org/hanschristian/"
+
+#: modules/categories-widget.php:29
+msgid "List"
+msgstr "Lista"
+
+#: modules/categories-widget.php:30
+msgid "Tiles"
+msgstr "Cuadros"
+
+#: modules/categories-widget.php:39
+#: modules/shortcode-list.php:105
+msgid "Name"
+msgstr "Nombre"
+
+#: modules/categories-widget.php:40
+#: modules/posts-widget.php:197
+#: modules/settings.php:158
+#: modules/shortcode-list.php:101
+#: modules/shortcode-list.php:102
+#: modules/shortcode-list.php:103
+#: modules/shortcode-list.php:104
+msgid "Number of posts"
+msgstr "Número de entradas"
+
+#: modules/categories-widget.php:41
+msgid "The order in which I have written them"
+msgstr "El orden en que las he escrito"
+
+#: modules/categories-widget.php:52
+msgid "Sections"
+msgstr "Secciones"
+
+#: modules/categories-widget.php:59
+#: modules/settings.php:228
+msgid "Featured categories"
+msgstr "Categorías destacadas"
+
+#: modules/categories-widget.php:62
+msgid "The categories with their image."
+msgstr "Las categorías con su imagen."
+
+#: modules/categories-widget.php:87
+msgid "posts"
+msgstr "entradas"
+
+#: modules/categories-widget.php:114
+#: modules/posts-widget.php:192
+#: modules/settings.php:147
+#: modules/settings.php:157
+#: modules/settings.php:168
+#: modules/settings.php:240
+#: modules/shortcode-list.php:46
+#: modules/shortcode-list.php:54
+#: modules/shortcode-list.php:56
+#: modules/shortcode-list.php:59
+#: modules/toc.php:181
+msgid "Title"
+msgstr "Título"
+
+#: modules/categories-widget.php:115
+#: modules/posts-widget.php:199
+#: modules/shortcode-list.php:50
+msgid "Design"
+msgstr "Diseño"
+
+#: modules/categories-widget.php:116
+msgid "Only these categories (their IDs, separated by commas)"
+msgstr "Solo estas categorías (sus números, separados por comas)"
+
+#: modules/categories-widget.php:117
+msgid "Sort by"
+msgstr "Ordenar por"
+
+#: modules/categories-widget.php:118
+#: modules/shortcode-list.php:59
+msgid "Direction"
+msgstr "Sentido"
+
+#: modules/categories-widget.php:118
+msgid "Ascending"
+msgstr "De menor a mayor"
+
+#: modules/categories-widget.php:118
+msgid "Descending"
+msgstr "De mayor a menor"
+
+#: modules/categories-widget.php:119
+msgid "Maximum number of categories (0: all)"
+msgstr "Máximo de categorías (0: todas)"
+
+#: modules/categories-widget.php:120
+msgid "Show the number of posts"
+msgstr "Mostrar el número de entradas"
+
+#: modules/categories-widget.php:132
+#: modules/categories-widget.php:139
+msgid "Category image"
+msgstr "Imagen de la categoría"
+
+#: modules/coming-soon-page.php:71
+msgid "Back on:"
+msgstr "Volvemos:"
+
+#: modules/coming-soon-page.php:71
+msgid "Opening on:"
+msgstr "Estreno:"
+
+#: modules/coming-soon.php:29
+msgid "The site is not available right now."
+msgstr "La web no está disponible ahora mismo."
+
+#: modules/coming-soon.php:37
+msgid "Visitors do not see the site, but the notice page."
+msgstr "Los visitantes no ven la web, sino la página de aviso."
+
+#: modules/coming-soon.php:37
+msgid "Change it in the settings"
+msgstr "Cambiarlo en los ajustes"
+
+#: modules/galleries.php:16
+msgid "Slider"
+msgstr "Pase de imágenes"
+
+#: modules/galleries.php:17
+msgid "Mosaic"
+msgstr "Mosaico"
+
+#. translators: 1: number of the image, 2: number of images.
+#: modules/galleries.php:80
+#, php-format
+msgid "%1$d of %2$d"
+msgstr "%1$d de %2$d"
+
+#: modules/galleries.php:84
+#: modules/shortcodes.php:222
+msgid "Image gallery"
+msgstr "Galería de imágenes"
+
+#: modules/galleries.php:99
+msgid "Normal"
+msgstr "Normal"
+
+#: modules/galleries.php:106
+#: modules/shortcode-list.php:34
+#: modules/shortcode-list.php:73
+#: modules/shortcode-list.php:85
+msgid "Type"
+msgstr "Tipo"
+
+#: modules/lightbox.php:67
+msgid "Enlarged image"
+msgstr "Imagen ampliada"
+
+#: modules/lightbox.php:71
+#: modules/shortcode-list.php:210
+msgid "Close"
+msgstr "Cerrar"
+
+#: modules/lightbox.php:72
+msgid "Previous image"
+msgstr "Imagen anterior"
+
+#: modules/lightbox.php:73
+msgid "Next image"
+msgstr "Imagen siguiente"
+
+#: modules/post-views.php:337
+#: modules/post-views.php:394
+#: modules/settings.php:393
+#: modules/shortcode-list.php:59
+msgid "Views"
+msgstr "Visitas"
+
+#: modules/post-views.php:363
+msgid "You are not allowed to do this."
+msgstr "No tienes permiso para hacer esto."
+
+#: modules/post-views.php:385
+msgid "Counted by this plugin"
+msgstr "Contadas por este plugin"
+
+#: modules/post-views.php:387
+msgid "Independent Analytics (only what Post Views Counter did not have)"
+msgstr "Independent Analytics (solo lo que no tenía Post Views Counter)"
+
+#: modules/post-views.php:388
+msgid "Old counter (custom field “views”)"
+msgstr "Contador antiguo (campo personalizado «views»)"
+
+#: modules/post-views.php:388
+msgid "Old counter (custom field “views”): not added"
+msgstr "Contador antiguo (campo personalizado «views»): sin sumar"
+
+#: modules/post-views.php:389
+msgid "Total shown"
+msgstr "Total que se muestra"
+
+#: modules/post-views.php:396
+msgid "History imported and totals recalculated."
+msgstr "Historial importado y totales recalculados."
+
+#: modules/post-views.php:398
+msgid "The history could not be imported. The previous figures have not changed."
+msgstr "No se ha podido importar el historial. Las cifras anteriores siguen intactas."
+
+#: modules/post-views.php:401
+msgid "Source"
+msgstr "Origen"
+
+#: modules/post-views.php:413
+msgid "Import the history of other counters"
+msgstr "Importar el historial de otros contadores"
+
+#: modules/post-views.php:414
+msgid "The views of Post Views Counter and Independent Analytics are imported. If you used both, they counted the same visits, so they are not added up: the higher figure of each entry and month is kept."
+msgstr "Se importan las visitas de Post Views Counter y de Independent Analytics. Si usabas los dos, contaban las mismas visitas, así que no se suman: de cada contenido y mes se toma la cifra más alta."
+
+#: modules/post-views.php:418
+msgid "Add the views of an old counter saved in the custom field “views”"
+msgstr "Sumar las visitas de un contador antiguo guardadas en el campo personalizado «views»"
+
+#: modules/post-views.php:419
+msgid "Delete the views counted by this plugin and start counting from now on (useful when moving the site)"
+msgstr "Borrar las visitas contadas por este plugin y empezar a contar desde ahora (útil al trasladar la web)"
+
+#: modules/post-views.php:420
+msgid "Import and recalculate"
+msgstr "Importar y recalcular"
+
+#: modules/posts-widget.php:16
+msgid "Most viewed of all time"
+msgstr "Más vistas de siempre"
+
+#: modules/posts-widget.php:17
+msgid "Most viewed of the last year"
+msgstr "Más vistas del último año"
+
+#: modules/posts-widget.php:18
+msgid "Most viewed of this month and the previous one"
+msgstr "Más vistas de este mes y el anterior"
+
+#: modules/posts-widget.php:19
+msgid "Latest"
+msgstr "Más recientes"
+
+#: modules/posts-widget.php:20
+msgid "Most commented"
+msgstr "Más comentadas"
+
+#: modules/posts-widget.php:21
+#: modules/shortcode-list.php:59
+msgid "Random"
+msgstr "Al azar"
+
+#: modules/posts-widget.php:32
+msgid "List with small image"
+msgstr "Lista con imagen pequeña"
+
+#: modules/posts-widget.php:33
+msgid "Numbered list with small image"
+msgstr "Lista numerada con imagen pequeña"
+
+#: modules/posts-widget.php:34
+msgid "Large image"
+msgstr "Imagen grande"
+
+#: modules/posts-widget.php:87
+msgid "Most viewed"
+msgstr "Lo más visto"
+
+#: modules/posts-widget.php:94
+#: modules/settings.php:221
+msgid "Posts with image"
+msgstr "Entradas con imagen"
+
+#: modules/posts-widget.php:97
+msgid "The most viewed, the latest or the most commented posts."
+msgstr "Las entradas más vistas, las más recientes o las más comentadas."
+
+#. translators: %s: number of views.
+#: modules/posts-widget.php:158
+#, php-format
+msgid "%s view"
+msgid_plural "%s views"
+msgstr[0] "%s visita"
+msgstr[1] "%s visitas"
+
+#: modules/posts-widget.php:191
+#: modules/shortcode-list.php:73
+#: modules/shortcode-list.php:85
+msgid "All"
+msgstr "Todas"
+
+#: modules/posts-widget.php:193
+msgid "Which posts"
+msgstr "Qué entradas"
+
+#: modules/posts-widget.php:195
+msgid "The view counter is switched off: the latest posts will be shown instead of the most viewed."
+msgstr "El contador de visitas está desactivado: en lugar de las más vistas, saldrán las más recientes."
+
+#: modules/posts-widget.php:198
+msgid "Category"
+msgstr "Categoría"
+
+#: modules/posts-widget.php:200
+msgid "Show the category"
+msgstr "Mostrar la categoría"
+
+#: modules/posts-widget.php:201
+msgid "Show the date"
+msgstr "Mostrar la fecha"
+
+#: modules/posts-widget.php:202
+msgid "Show the views"
+msgstr "Mostrar las visitas"
+
+#. translators: %s: number of minutes.
+#: modules/reading-time.php:24
+#, php-format
+msgid "%s minute read"
+msgid_plural "%s minutes read"
+msgstr[0] "%s minuto de lectura"
+msgstr[1] "%s minutos de lectura"
+
+#: modules/related.php:71
+#: modules/settings.php:154
+msgid "Related posts"
+msgstr "Artículos relacionados"
+
+#: modules/settings.php:50
+msgid "Tags"
+msgstr "Etiquetas"
+
+#: modules/settings.php:50
+msgid "Categories"
+msgstr "Categorías"
+
+#: modules/settings.php:51
+msgid "Go to the widgets"
+msgstr "Ir a los widgets"
+
+#: modules/settings.php:52
+msgid "Writing"
+msgstr "Escribir"
+
+#: modules/settings.php:53
+msgid "Entries"
+msgstr "Entradas"
+
+#: modules/settings.php:54
+#: modules/shortcode-list.php:58
+#: modules/shortcode-list.php:85
+msgid "Images"
+msgstr "Imágenes"
+
+#: modules/settings.php:55
+msgid "Site"
+msgstr "La web"
+
+#: modules/settings.php:59
+msgid "Classic editor"
+msgstr "Editor clásico"
+
+#: modules/settings.php:60
+msgid "Uses the classic editor instead of the block editor."
+msgstr "Usa el editor de siempre en lugar del editor de bloques."
+
+#: modules/settings.php:62
+#: modules/taxonomies-field.php:161
+msgid "Use it in"
+msgstr "Usarlo en"
+
+#: modules/settings.php:63
+msgid "Also use the classic widgets screen"
+msgstr "Usar también la pantalla clásica de widgets"
+
+#: modules/settings.php:64
+msgid "Do not load the block editor styles on the site"
+msgstr "No cargar en la web los estilos del editor de bloques"
+
+#: modules/settings.php:64
+msgid "Leave it unchecked if any of your pages is made with blocks."
+msgstr "Déjalo sin marcar si alguna de tus páginas está hecha con bloques."
+
+#: modules/settings.php:69
+msgid "Custom taxonomies"
+msgstr "Taxonomías personalizadas"
+
+#: modules/settings.php:70
+msgid "Your own ways to classify the entries, besides categories and tags: brands, places, people… If you switch it off, their pages disappear from the site, but the data is kept."
+msgstr "Tus propias formas de clasificar el contenido, además de las categorías y las etiquetas: marcas, lugares, personas… Si las desactivas, sus páginas dejan de existir en la web, pero los datos se conservan."
+
+#: modules/settings.php:72
+msgid "Taxonomies"
+msgstr "Taxonomías"
+
+#: modules/settings.php:77
+msgid "Video thumbnails"
+msgstr "Miniaturas de vídeo"
+
+#: modules/settings.php:78
+msgid "Sets the image of the video as the featured image of the posts that have none. The image is requested from the video service and saved in your media library."
+msgstr "Pone la imagen del vídeo como imagen destacada en las entradas que no tienen una. La imagen se pide al servicio de vídeo y se guarda en tu biblioteca de medios."
+
+#: modules/settings.php:80
+msgid "Do it automatically when publishing"
+msgstr "Hacerlo solo al publicar"
+
+#: modules/settings.php:80
+msgid "You can also do it by hand: select the posts in the list and choose “Set video image” in the bulk actions."
+msgstr "También puedes hacerlo a mano: marca las entradas en la lista y elige «Poner imagen del vídeo» en las acciones en lote."
+
+#: modules/settings.php:81
+msgid "Services"
+msgstr "Servicios"
+
+#: modules/settings.php:86
+msgid "Video player"
+msgstr "Reproductor de vídeo"
+
+#: modules/settings.php:87
+msgid "Puts videos in the entries with [pknife_video url=\"…\"]. It uses the player of the browser, so it loads no JavaScript."
+msgstr "Pone vídeos en las entradas con [pknife_video url=\"…\"]. Usa el reproductor del navegador, así que no carga JavaScript."
+
+#: modules/settings.php:89
+msgid "Before pressing play, load"
+msgstr "Antes de pulsar reproducir, cargar"
+
+#: modules/settings.php:89
+msgid "Nothing"
+msgstr "Nada"
+
+#: modules/settings.php:89
+msgid "Only the length and the first image"
+msgstr "Solo la duración y la primera imagen"
+
+#: modules/settings.php:89
+msgid "Whatever the browser decides"
+msgstr "Lo que decida el navegador"
+
+#: modules/settings.php:90
+msgid "Show the download option in the browsers that have it"
+msgstr "Mostrar la opción de descarga en los navegadores que la tienen"
+
+#: modules/settings.php:95
+msgid "Insert shortcodes"
+msgstr "Insertar shortcodes"
+
+#: modules/settings.php:96
+msgid "A button in the classic editor to insert the shortcodes of this plugin, and a page with all of them and their description."
+msgstr "Un botón en el editor clásico para insertar los shortcodes de este plugin, y una página con todos ellos y su descripción."
+
+#: modules/settings.php:98
+msgid "See the shortcodes"
+msgstr "Ver los shortcodes"
+
+#: modules/settings.php:102
+msgid "Design shortcodes"
+msgstr "Shortcodes de diseño"
+
+#: modules/settings.php:103
+msgid "Pieces to compose the entries. If you switch one off, its content is still shown, but without the design."
+msgstr "Piezas para componer el contenido. Si desactivas una, su contenido se sigue viendo, pero sin el diseño."
+
+#: modules/settings.php:107
+msgid "Available"
+msgstr "Disponibles"
+
+#: modules/settings.php:109
+msgid "Columns: [pknife_row] and [pknife_column]"
+msgstr "Columnas: [pknife_row] y [pknife_column]"
+
+#: modules/settings.php:110
+msgid "Box with a title: [pknife_box]"
+msgstr "Caja con título: [pknife_box]"
+
+#: modules/settings.php:111
+msgid "Quote: [pknife_quote]"
+msgstr "Cita: [pknife_quote]"
+
+#: modules/settings.php:112
+msgid "Collapsible texts: [pknife_accordion] and [pknife_spoiler]"
+msgstr "Desplegables: [pknife_accordion] y [pknife_spoiler]"
+
+#: modules/settings.php:113
+msgid "Image slider: [pknife_slider]"
+msgstr "Pase de imágenes: [pknife_slider]"
+
+#: modules/settings.php:114
+msgid "List of entries: [pknife_posts]"
+msgstr "Lista de entradas: [pknife_posts]"
+
+#: modules/settings.php:115
+msgid "Headlines from another site: [pknife_feed]"
+msgstr "Titulares de otra web: [pknife_feed]"
+
+#: modules/settings.php:123
+msgid "Site data"
+msgstr "Datos del sitio"
+
+#: modules/settings.php:124
+msgid "Shortcodes that write up-to-date data in any text: name of the site, last update, number of entries, comments or terms, lists of posts and more. “Insert shortcodes” shows them all."
+msgstr "Shortcodes que escriben datos siempre al día en cualquier texto: nombre del sitio, última actualización, número de entradas, comentarios o términos, listas de entradas y más. En «Insertar shortcodes» están todos."
+
+#: modules/settings.php:126
+msgid "Separate the thousands"
+msgstr "Separar los miles"
+
+#: modules/settings.php:132
+msgid "View counter"
+msgstr "Contador de visitas"
+
+#: modules/settings.php:133
+msgid "Counts the views without third-party cookies or personal data."
+msgstr "Cuenta las visitas sin cookies de terceros ni datos personales."
+
+#: modules/settings.php:135
+msgid "Count in"
+msgstr "Contar en"
+
+#: modules/settings.php:136
+msgid "Hours until the same person is counted again"
+msgstr "Horas hasta volver a contar a la misma persona"
+
+#: modules/settings.php:137
+msgid "Do not count the views of those who write on the site"
+msgstr "No contar las visitas de quienes escriben en la web"
+
+#: modules/settings.php:138
+msgid "Show the “Views” column in the lists of entries"
+msgstr "Mostrar la columna «Visitas» en las listas de contenido"
+
+#: modules/settings.php:140
+msgid "See and import views"
+msgstr "Ver e importar visitas"
+
+#: modules/settings.php:144
+msgid "Share buttons"
+msgstr "Botones de compartir"
+
+#: modules/settings.php:145
+msgid "Links to share each post, without code from the social networks."
+msgstr "Enlaces para compartir cada entrada, sin código de las redes sociales."
+
+#: modules/settings.php:147
+msgid "Share"
+msgstr "Compartir"
+
+#: modules/settings.php:148
+msgid "Buttons"
+msgstr "Botones"
+
+#: modules/settings.php:148
+msgid "Email"
+msgstr "Correo"
+
+#: modules/settings.php:149
+msgid "Position"
+msgstr "Posición"
+
+#: modules/settings.php:149
+msgid "At the end of the post"
+msgstr "Al final de la entrada"
+
+#: modules/settings.php:149
+msgid "At the beginning of the post"
+msgstr "Al principio de la entrada"
+
+#: modules/settings.php:149
+msgid "At the beginning and at the end"
+msgstr "Al principio y al final"
+
+#: modules/settings.php:155
+msgid "Similar posts at the end of each post."
+msgstr "Entradas parecidas al final de cada entrada."
+
+#: modules/settings.php:157
+msgid "You may also like"
+msgstr "También te puede interesar"
+
+#: modules/settings.php:159
+msgid "Find similar posts by"
+msgstr "Buscar parecidos por"
+
+#: modules/settings.php:164
+#: modules/shortcode-list.php:62
+#: modules/toc.php:150
+msgid "Table of contents"
+msgstr "Tabla de contenidos"
+
+#: modules/settings.php:165
+msgid "A list with the headings of the entry. Use it as a widget, with the shortcode [pknife_toc] or automatically in every post."
+msgstr "Un índice con los títulos del texto. Úsalo como widget, con el shortcode [pknife_toc] o automáticamente en todas las entradas."
+
+#: modules/settings.php:167
+msgid "Put it automatically at the beginning of each post"
+msgstr "Ponerlo solo al principio de cada entrada"
+
+#: modules/settings.php:168
+#: modules/toc.php:137
+#: modules/toc.php:139
+msgid "Contents"
+msgstr "Contenido"
+
+#: modules/settings.php:169
+#: modules/toc.php:182
+msgid "Heading levels"
+msgstr "Niveles de títulos"
+
+#: modules/settings.php:170
+#: modules/toc.php:183
+msgid "Minimum number of headings to show it"
+msgstr "Mínimo de títulos para mostrarlo"
+
+#: modules/settings.php:171
+#: modules/toc.php:184
+msgid "Minimum number of characters in the entry"
+msgstr "Mínimo de caracteres del texto"
+
+#: modules/settings.php:171
+msgid "The widget has its own options."
+msgstr "El widget tiene sus propias opciones."
+
+#: modules/settings.php:177
+#: modules/shortcode-list.php:92
+msgid "Reading time"
+msgstr "Tiempo de lectura"
+
+#: modules/settings.php:178
+msgid "Calculates the minutes it takes to read each entry. Use the shortcode [pknife_reading_time], or let a compatible theme show it next to the date."
+msgstr "Calcula los minutos que se tarda en leer cada contenido. Usa el shortcode [pknife_reading_time] o deja que un tema compatible lo muestre junto a la fecha."
+
+#: modules/settings.php:180
+msgid "Words per minute"
+msgstr "Palabras por minuto"
+
+#: modules/settings.php:186
+msgid "Enlarge images"
+msgstr "Ampliar imágenes"
+
+#: modules/settings.php:187
+msgid "When an image that links to its large version is clicked, it opens over the page."
+msgstr "Al pulsar una imagen que enlaza a su versión grande, se abre sobre la página."
+
+#: modules/settings.php:189
+msgid "Move to the previous or next image"
+msgstr "Pasar a la imagen anterior o siguiente"
+
+#: modules/settings.php:190
+msgid "Show the caption"
+msgstr "Mostrar el pie de foto"
+
+#: modules/settings.php:195
+msgid "Special galleries"
+msgstr "Galerías especiales"
+
+#: modules/settings.php:196
+msgid "Two more designs for the galleries: slider and mosaic. Choose them in “Type” when you create the gallery in the classic editor."
+msgstr "Dos diseños más para las galerías: pase de imágenes y mosaico. Se eligen en «Tipo» al crear la galería en el editor clásico."
+
+#: modules/settings.php:198
+msgid "Height of the mosaic rows, in pixels"
+msgstr "Altura de las filas del mosaico, en píxeles"
+
+#: modules/settings.php:199
+msgid "Space between the mosaic images, in pixels"
+msgstr "Separación en el mosaico, en píxeles"
+
+#: modules/settings.php:200
+msgid "Show the captions"
+msgstr "Mostrar los pies de foto"
+
+#: modules/settings.php:205
+msgid "SVG images"
+msgstr "Imágenes SVG"
+
+#: modules/settings.php:206
+msgid "Lets you upload SVG images to the media library. Each file is cleaned when it is uploaded, because an SVG can contain dangerous code. If you switch it off, the ones already uploaded are still shown."
+msgstr "Permite subir imágenes SVG a la biblioteca de medios. Cada archivo se limpia al subirlo, porque un SVG puede llevar código peligroso. Si lo apagas, las que ya están subidas se siguen viendo."
+
+#: modules/settings.php:208
+msgid "Who can upload them"
+msgstr "Quién puede subirlas"
+
+#: modules/settings.php:208
+#: modules/settings.php:245
+msgid "Only administrators"
+msgstr "Solo los administradores"
+
+#: modules/settings.php:208
+msgid "Administrators and editors"
+msgstr "Administradores y editores"
+
+#: modules/settings.php:208
+msgid "Everyone who can upload files"
+msgstr "Todos los que pueden subir archivos"
+
+#: modules/settings.php:214
+msgid "Widget visibility"
+msgstr "Visibilidad de widgets"
+
+#: modules/settings.php:215
+msgid "Decide on which pages each widget appears, in the “Visibility” section of its form. If you switch it off, every widget appears everywhere."
+msgstr "Decide en qué páginas aparece cada widget, en el apartado «Visibilidad» de su formulario. Si lo desactivas, todos los widgets aparecen en todas partes."
+
+#: modules/settings.php:222
+msgid "A widget with the most viewed, the latest or the most commented posts. The title, the number of posts and the design are chosen in each widget."
+msgstr "Un widget con las entradas más vistas, las más recientes o las más comentadas. El título, el número de entradas y el diseño se eligen en cada widget."
+
+#: modules/settings.php:229
+msgid "A widget with the categories and their image. The image is chosen when editing each category, and everything else in each widget."
+msgstr "Un widget con las categorías y su imagen. La imagen se elige al editar cada categoría, y lo demás en cada widget."
+
+#: modules/settings.php:231
+msgid "See the categories"
+msgstr "Ver las categorías"
+
+#: modules/settings.php:236
+msgid "Coming soon and maintenance"
+msgstr "Próximamente y mantenimiento"
+
+#: modules/settings.php:237
+msgid "Shows a notice page instead of the site. When you switch it on, visitors stop seeing the site."
+msgstr "Muestra una página de aviso en lugar de la web. Al activarlo, los visitantes dejan de ver la web."
+
+#: modules/settings.php:239
+msgid "Reason"
+msgstr "Motivo"
+
+#: modules/settings.php:239
+msgid "Maintenance: the site will be back soon"
+msgstr "Mantenimiento: la web vuelve pronto"
+
+#: modules/settings.php:239
+msgid "Coming soon: the site has not opened yet"
+msgstr "Próximamente: la web aún no se ha estrenado"
+
+#: modules/settings.php:239
+msgid "In maintenance, search engines keep your pages and come back later. In “Coming soon”, they are asked not to store the notice page."
+msgstr "En mantenimiento, los buscadores conservan tus páginas y vuelven más tarde. En «Próximamente», se les pide que no guarden la página de aviso."
+
+#: modules/settings.php:240
+msgid "We will be right back"
+msgstr "Volvemos enseguida"
+
+#: modules/settings.php:241
+msgid "Message"
+msgstr "Mensaje"
+
+#: modules/settings.php:241
+msgid "We are making changes to the site. Please visit us again in a while."
+msgstr "Estamos haciendo cambios en la web. Vuelve a visitarnos dentro de un rato."
+
+#: modules/settings.php:242
+msgid "Return date"
+msgstr "Fecha de vuelta"
+
+#: modules/settings.php:242
+msgid "Optional. It is shown under the message, but the site does not come back by itself."
+msgstr "Opcional. Se muestra bajo el mensaje, pero la web no vuelve sola."
+
+#: modules/settings.php:243
+msgid "Image"
+msgstr "Imagen"
+
+#: modules/settings.php:243
+msgid "If you choose none, the logo of the site is used."
+msgstr "Si no eliges ninguna, se usa el logotipo de la web."
+
+#: modules/settings.php:244
+msgid "Background color"
+msgstr "Color de fondo"
+
+#: modules/settings.php:245
+msgid "Who can still see the site"
+msgstr "Pueden seguir viendo la web"
+
+#: modules/settings.php:245
+msgid "Everyone who writes on it"
+msgstr "Todas las personas que escriben en ella"
+
+#: modules/settings.php:247
+msgid "See how it looks"
+msgstr "Ver cómo queda"
+
+#: modules/settings.php:251
+msgid "Custom code"
+msgstr "Código propio"
+
+#: modules/settings.php:252
+msgid "Adds code to every page, for example to verify the site with a service."
+msgstr "Añade código a todas las páginas, por ejemplo para verificar la web en un servicio."
+
+#: modules/settings.php:254
+msgid "In the header"
+msgstr "En la cabecera"
+
+#: modules/settings.php:255
+msgid "At the end of the page"
+msgstr "Al final de la página"
+
+#: modules/settings.php:392
+msgid "Functions"
+msgstr "Funciones"
+
+#: modules/settings.php:439
+msgid "Settings"
+msgstr "Ajustes"
+
+#: modules/settings.php:450
+#: modules/settings.php:464
+msgid "Choose image"
+msgstr "Elegir imagen"
+
+#: modules/settings.php:450
+msgid "Use this image"
+msgstr "Usar esta imagen"
+
+#: modules/settings.php:465
+msgid "Remove image"
+msgstr "Quitar imagen"
+
+#: modules/settings.php:520
+msgid "Switch on only what you need. Changes are applied when you save."
+msgstr "Activa solo lo que necesites. Los cambios se aplican al guardar."
+
+#. translators: %s: name of another plugin.
+#: modules/settings.php:533
+#, php-format
+msgid "To use this function, first deactivate the plugin “%s”, which does the same."
+msgstr "Para usar esta función, desactiva antes el plugin «%s», que hace lo mismo."
+
+#: modules/settings.php:536
+msgid "Configure"
+msgstr "Configurar"
+
+#: modules/settings.php:558
+msgid "Save changes"
+msgstr "Guardar cambios"
+
+#: modules/share.php:90
+msgid "(opens in a new tab)"
+msgstr "(se abre en otra pestaña)"
+
+#: modules/share.php:93
+msgid "Share this post"
+msgstr "Compartir esta entrada"
+
+#: modules/shortcode-list.php:23
+#: modules/shortcode-list.php:24
+msgid "Yes"
+msgstr "Sí"
+
+#: modules/shortcode-list.php:23
+#: modules/shortcode-list.php:24
+msgid "No"
+msgstr "No"
+
+#: modules/shortcode-list.php:33
+msgid "Taxonomy"
+msgstr "Taxonomía"
+
+#: modules/shortcode-list.php:35
+msgid "Entry ID"
+msgstr "ID de la entrada"
+
+#: modules/shortcode-list.php:35
+msgid "Leave it empty to use the entry where you put it."
+msgstr "Déjalo vacío para usar la entrada donde lo pongas."
+
+#: modules/shortcode-list.php:36
+msgid "Date format"
+msgstr "Formato de la fecha"
+
+#: modules/shortcode-list.php:36
+msgid "For example: j F Y, H:i. If you leave it empty, the format of the site is used."
+msgstr "Por ejemplo: j F Y, H:i. Si lo dejas vacío, se usa el formato del sitio."
+
+#: modules/shortcode-list.php:37
+msgid "CSS class"
+msgstr "Clase CSS"
+
+#: modules/shortcode-list.php:37
+msgid "Optional, to style it."
+msgstr "Opcional, para darle estilo."
+
+#: modules/shortcode-list.php:38
+msgid "Write your text here"
+msgstr "Escribe aquí tu texto"
+
+#: modules/shortcode-list.php:51
+msgid "Two columns"
+msgstr "Dos columnas"
+
+#: modules/shortcode-list.php:51
+msgid "A row with two equal columns."
+msgstr "Una fila con dos columnas iguales."
+
+#: modules/shortcode-list.php:52
+msgid "Three columns"
+msgstr "Tres columnas"
+
+#: modules/shortcode-list.php:52
+msgid "A row with three equal columns."
+msgstr "Una fila con tres columnas iguales."
+
+#: modules/shortcode-list.php:53
+msgid "One more column"
+msgstr "Una columna más"
+
+#: modules/shortcode-list.php:53
+msgid "To add it inside a row."
+msgstr "Para añadirla dentro de una fila."
+
+#: modules/shortcode-list.php:53
+msgid "Width"
+msgstr "Ancho"
+
+#: modules/shortcode-list.php:53
+msgid "Centered"
+msgstr "Centrada"
+
+#: modules/shortcode-list.php:54
+msgid "Box with a title"
+msgstr "Caja con título"
+
+#: modules/shortcode-list.php:54
+msgid "Highlights a text in a colored box."
+msgstr "Destaca un texto en una caja de color."
+
+#: modules/shortcode-list.php:54
+msgid "Color of the box"
+msgstr "Color de la caja"
+
+#: modules/shortcode-list.php:54
+msgid "Color of the title"
+msgstr "Color del título"
+
+#: modules/shortcode-list.php:54
+msgid "Rounded corners, in pixels"
+msgstr "Esquinas redondeadas, en píxeles"
+
+#: modules/shortcode-list.php:55
+msgid "Quote"
+msgstr "Cita"
+
+#: modules/shortcode-list.php:55
+msgid "A quote with its author and a link."
+msgstr "Una cita con su autor y un enlace."
+
+#: modules/shortcode-list.php:55
+#: modules/shortcode-list.php:96
+msgid "Author"
+msgstr "Autor"
+
+#: modules/shortcode-list.php:55
+msgid "Link of the author"
+msgstr "Enlace del autor"
+
+#: modules/shortcode-list.php:56
+msgid "Collapsible text"
+msgstr "Texto desplegable"
+
+#: modules/shortcode-list.php:56
+msgid "A title that shows or hides its text when pressed."
+msgstr "Un título que muestra u oculta su texto al pulsarlo."
+
+#: modules/shortcode-list.php:56
+msgid "Open from the start"
+msgstr "Abierto desde el principio"
+
+#: modules/shortcode-list.php:56
+msgid "Anchor"
+msgstr "Ancla"
+
+#: modules/shortcode-list.php:56
+msgid "Optional, to link directly to it."
+msgstr "Opcional, para enlazar directamente a él."
+
+#: modules/shortcode-list.php:57
+msgid "Accordion"
+msgstr "Acordeón"
+
+#: modules/shortcode-list.php:57
+msgid "Several collapsible texts. When one opens, the others close."
+msgstr "Varios textos desplegables. Al abrir uno, los demás se cierran."
+
+#: modules/shortcode-list.php:58
+msgid "Image slider"
+msgstr "Slider de imágenes"
+
+#: modules/shortcode-list.php:58
+msgid "Several images in a strip, one at a time."
+msgstr "Varias imágenes en una tira, de una en una."
+
+#: modules/shortcode-list.php:58
+msgid "Width, in pixels"
+msgstr "Ancho, en píxeles"
+
+#: modules/shortcode-list.php:58
+msgid "Height, in pixels"
+msgstr "Alto, en píxeles"
+
+#: modules/shortcode-list.php:58
+msgid "Show the titles"
+msgstr "Mostrar los títulos"
+
+#: modules/shortcode-list.php:59
+msgid "List of entries with image"
+msgstr "Lista de entradas con imagen"
+
+#: modules/shortcode-list.php:59
+msgid "Entries of a category or another taxonomy, with image and summary."
+msgstr "Entradas de una categoría u otra taxonomía, con imagen y resumen."
+
+#: modules/shortcode-list.php:59
+#: modules/shortcode-list.php:80
+msgid "Number of entries"
+msgstr "Número de entradas"
+
+#: modules/shortcode-list.php:59
+msgid "If you leave it empty, the number of the reading settings is used."
+msgstr "Si lo dejas vacío, se usa el número de los ajustes de lectura."
+
+#: modules/shortcode-list.php:59
+msgid "Term IDs"
+msgstr "ID de los términos"
+
+#: modules/shortcode-list.php:59
+msgid "Separated by commas. Empty for all."
+msgstr "Separados por comas. Vacío para todos."
+
+#: modules/shortcode-list.php:59
+#: modules/shortcode-list.php:105
+msgid "Order by"
+msgstr "Ordenar por"
+
+#: modules/shortcode-list.php:59
+#: modules/shortcode-list.php:77
+msgid "Date"
+msgstr "Fecha"
+
+#: modules/shortcode-list.php:59
+msgid "Last change"
+msgstr "Último cambio"
+
+#: modules/shortcode-list.php:59
+msgid "Comments"
+msgstr "Comentarios"
+
+#: modules/shortcode-list.php:59
+msgid "From highest to lowest"
+msgstr "De mayor a menor"
+
+#: modules/shortcode-list.php:59
+msgid "From lowest to highest"
+msgstr "De menor a mayor"
+
+#: modules/shortcode-list.php:59
+msgid "Template"
+msgstr "Plantilla"
+
+#: modules/shortcode-list.php:59
+msgid "Optional: a file of the “templates” folder of your theme."
+msgstr "Opcional: un archivo de la carpeta «templates» de tu tema."
+
+#: modules/shortcode-list.php:60
+msgid "Headlines from another site"
+msgstr "Titulares de otra web"
+
+#: modules/shortcode-list.php:60
+msgid "The latest headlines of a feed (RSS)."
+msgstr "Los últimos titulares de un feed (RSS)."
+
+#: modules/shortcode-list.php:60
+msgid "Address of the feed"
+msgstr "Dirección del feed"
+
+#: modules/shortcode-list.php:60
+msgid "Number of headlines"
+msgstr "Número de titulares"
+
+#: modules/shortcode-list.php:61
+msgid "Video"
+msgstr "Vídeo"
+
+#: modules/shortcode-list.php:61
+msgid "A video of your media library or another address."
+msgstr "Un vídeo de tu biblioteca de medios o de otra dirección."
+
+#: modules/shortcode-list.php:61
+msgid "Cover image"
+msgstr "Imagen de portada"
+
+#: modules/shortcode-list.php:61
+msgid "Caption"
+msgstr "Pie"
+
+#: modules/shortcode-list.php:61
+msgid "Maximum width, in pixels"
+msgstr "Ancho máximo, en píxeles"
+
+#: modules/shortcode-list.php:61
+msgid "Show the controls"
+msgstr "Mostrar los controles"
+
+#: modules/shortcode-list.php:61
+msgid "Start by itself (without sound)"
+msgstr "Empezar solo (sin sonido)"
+
+#: modules/shortcode-list.php:61
+msgid "Repeat"
+msgstr "Repetir"
+
+#: modules/shortcode-list.php:62
+msgid "The list of headings of the entry."
+msgstr "La lista de títulos de la entrada."
+
+#: modules/shortcode-list.php:64
+msgid "The site"
+msgstr "El sitio"
+
+#: modules/shortcode-list.php:65
+msgid "Name of the site"
+msgstr "Nombre del sitio"
+
+#: modules/shortcode-list.php:66
+msgid "Description of the site"
+msgstr "Descripción del sitio"
+
+#: modules/shortcode-list.php:67
+msgid "Link to the home page"
+msgstr "Enlace a la portada"
+
+#: modules/shortcode-list.php:67
+#: modules/shortcode-list.php:68
+msgid "Text"
+msgstr "Texto"
+
+#: modules/shortcode-list.php:67
+msgid "If you leave it empty, the name of the site is used."
+msgstr "Si lo dejas vacío, se usa el nombre del sitio."
+
+#: modules/shortcode-list.php:68
+msgid "Email address"
+msgstr "Dirección de correo"
+
+#: modules/shortcode-list.php:68
+msgid "A link to write to you, disguised to make it harder for spam robots to collect."
+msgstr "Un enlace para escribirte, disimulado para que a los robots de spam les cueste más recogerlo."
+
+#: modules/shortcode-list.php:68
+msgid "Address"
+msgstr "Dirección"
+
+#: modules/shortcode-list.php:68
+msgid "If you leave it empty, the address is shown."
+msgstr "Si lo dejas vacío, se muestra la dirección."
+
+#: modules/shortcode-list.php:69
+msgid "Search box"
+msgstr "Buscador"
+
+#: modules/shortcode-list.php:70
+msgid "Menu"
+msgstr "Menú"
+
+#: modules/shortcode-list.php:70
+msgid "One of the menus of the site."
+msgstr "Uno de los menús del sitio."
+
+#: modules/shortcode-list.php:72
+msgid "Dates"
+msgstr "Fechas"
+
+#: modules/shortcode-list.php:73
+msgid "Last update of the site"
+msgstr "Última actualización del sitio"
+
+#: modules/shortcode-list.php:73
+msgid "The date of the last change in any entry or page."
+msgstr "La fecha del último cambio en cualquier entrada o página."
+
+#: modules/shortcode-list.php:73
+msgid "Count also drafts and private entries"
+msgstr "Contar también los borradores y las entradas privadas"
+
+#: modules/shortcode-list.php:74
+msgid "Today’s date"
+msgstr "Fecha de hoy"
+
+#: modules/shortcode-list.php:75
+msgid "Current year"
+msgstr "Año actual"
+
+#: modules/shortcode-list.php:75
+msgid "For example, for the copyright notice."
+msgstr "Por ejemplo, para el aviso de derechos de autor."
+
+#: modules/shortcode-list.php:76
+msgid "Date of the first post"
+msgstr "Fecha de la primera entrada"
+
+#: modules/shortcode-list.php:77
+msgid "Years since a date"
+msgstr "Años desde una fecha"
+
+#: modules/shortcode-list.php:77
+msgid "For example, the years your site has been online."
+msgstr "Por ejemplo, los años que lleva tu sitio en internet."
+
+#: modules/shortcode-list.php:77
+msgid "If you leave it empty, the date of the first post is used."
+msgstr "Si lo dejas vacío, se usa la fecha de la primera entrada."
+
+#: modules/shortcode-list.php:79
+msgid "Figures"
+msgstr "Cifras"
+
+#: modules/shortcode-list.php:80
+msgid "The published ones."
+msgstr "Las publicadas."
+
+#: modules/shortcode-list.php:81
+msgid "Number of terms in a taxonomy"
+msgstr "Número de términos de una taxonomía"
+
+#: modules/shortcode-list.php:81
+msgid "How many categories, tags or terms of your own taxonomies there are."
+msgstr "Cuántas categorías, etiquetas o términos de tus propias taxonomías hay."
+
+#: modules/shortcode-list.php:81
+msgid "Count also those without entries"
+msgstr "Contar también los que no tienen entradas"
+
+#: modules/shortcode-list.php:82
+msgid "Number of entries of a term"
+msgstr "Número de entradas de un término"
+
+#: modules/shortcode-list.php:82
+msgid "How many entries a category, a tag or another term has."
+msgstr "Cuántas entradas tiene una categoría, una etiqueta u otro término."
+
+#: modules/shortcode-list.php:82
+msgid "Name of the term"
+msgstr "Nombre del término"
+
+#: modules/shortcode-list.php:83
+msgid "Number of categories"
+msgstr "Número de categorías"
+
+#: modules/shortcode-list.php:83
+msgid "Those with entries."
+msgstr "Las que tienen entradas."
+
+#: modules/shortcode-list.php:84
+msgid "Number of comments"
+msgstr "Número de comentarios"
+
+#: modules/shortcode-list.php:85
+msgid "Number of files"
+msgstr "Número de archivos"
+
+#: modules/shortcode-list.php:85
+msgid "Files in the media library."
+msgstr "Archivos de la biblioteca de medios."
+
+#: modules/shortcode-list.php:85
+msgid "Videos"
+msgstr "Vídeos"
+
+#: modules/shortcode-list.php:85
+msgid "Audio"
+msgstr "Audio"
+
+#: modules/shortcode-list.php:86
+msgid "Number of authors"
+msgstr "Número de autores"
+
+#: modules/shortcode-list.php:86
+msgid "People with at least one published post."
+msgstr "Personas con al menos una entrada publicada."
+
+#: modules/shortcode-list.php:87
+msgid "Number of users"
+msgstr "Número de usuarios"
+
+#: modules/shortcode-list.php:87
+msgid "Everyone with an account on the site."
+msgstr "Todos los que tienen cuenta en el sitio."
+
+#: modules/shortcode-list.php:88
+msgid "Total views"
+msgstr "Visitas totales"
+
+#: modules/shortcode-list.php:88
+msgid "The views of all the entries together."
+msgstr "Las visitas de todas las entradas juntas."
+
+#: modules/shortcode-list.php:90
+msgid "The entry"
+msgstr "La entrada"
+
+#: modules/shortcode-list.php:91
+msgid "Views of an entry"
+msgstr "Visitas de una entrada"
+
+#: modules/shortcode-list.php:93
+msgid "Title of an entry"
+msgstr "Título de una entrada"
+
+#: modules/shortcode-list.php:93
+#: modules/shortcode-list.php:96
+msgid "With a link"
+msgstr "Con enlace"
+
+#: modules/shortcode-list.php:94
+msgid "Publication date"
+msgstr "Fecha de publicación"
+
+#: modules/shortcode-list.php:95
+msgid "Date of its last change"
+msgstr "Fecha de su último cambio"
+
+#: modules/shortcode-list.php:97
+msgid "Categories, tags or other terms"
+msgstr "Categorías, etiquetas u otros términos"
+
+#: modules/shortcode-list.php:97
+msgid "Those of the entry, with links."
+msgstr "Los de la entrada, con enlaces."
+
+#: modules/shortcode-list.php:98
+msgid "Number of comments of an entry"
+msgstr "Número de comentarios de una entrada"
+
+#: modules/shortcode-list.php:100
+msgid "Lists"
+msgstr "Listas"
+
+#: modules/shortcode-list.php:101
+msgid "Latest posts"
+msgstr "Últimas entradas"
+
+#: modules/shortcode-list.php:101
+#: modules/shortcode-list.php:102
+#: modules/shortcode-list.php:103
+msgid "A simple list of links."
+msgstr "Una lista sencilla de enlaces."
+
+#: modules/shortcode-list.php:102
+msgid "Recently updated posts"
+msgstr "Entradas actualizadas hace poco"
+
+#: modules/shortcode-list.php:103
+msgid "Most viewed posts"
+msgstr "Entradas más vistas"
+
+#: modules/shortcode-list.php:104
+msgid "Random posts"
+msgstr "Entradas al azar"
+
+#: modules/shortcode-list.php:104
+msgid "They change on each visit, unless the page is cached."
+msgstr "Cambian en cada visita, salvo que la página esté en caché."
+
+#: modules/shortcode-list.php:105
+msgid "Terms of a taxonomy"
+msgstr "Términos de una taxonomía"
+
+#: modules/shortcode-list.php:105
+msgid "Categories, tags or terms of your own taxonomies, with links."
+msgstr "Categorías, etiquetas o términos de tus propias taxonomías, con enlaces."
+
+#: modules/shortcode-list.php:105
+#: modules/shortcode-list.php:106
+msgid "How many"
+msgstr "Cuántos"
+
+#: modules/shortcode-list.php:105
+msgid "0 to show all."
+msgstr "0 para mostrar todos."
+
+#: modules/shortcode-list.php:105
+#: modules/taxonomies-field.php:50
+msgid "Most used"
+msgstr "Más usados"
+
+#: modules/shortcode-list.php:105
+msgid "Show how many entries each one has"
+msgstr "Mostrar cuántas entradas tiene cada uno"
+
+#: modules/shortcode-list.php:106
+msgid "Archive by date"
+msgstr "Archivo por fechas"
+
+#: modules/shortcode-list.php:106
+msgid "Links to the posts of each month or year."
+msgstr "Enlaces a las entradas de cada mes o año."
+
+#: modules/shortcode-list.php:106
+msgid "By"
+msgstr "Por"
+
+#: modules/shortcode-list.php:106
+msgid "Months"
+msgstr "Meses"
+
+#: modules/shortcode-list.php:106
+msgid "Years"
+msgstr "Años"
+
+#: modules/shortcode-list.php:106
+msgid "Empty to show all."
+msgstr "Vacío para mostrar todos."
+
+#: modules/shortcode-list.php:127
+#: modules/taxonomies-field.php:42
+msgid "Search"
+msgstr "Buscar"
+
+#: modules/shortcode-list.php:144
+#: modules/shortcode-list.php:170
+msgid "Choose"
+msgstr "Elegir"
+
+#: modules/shortcode-list.php:160
+msgid "No shortcode matches your search."
+msgstr "Ningún shortcode coincide con tu búsqueda."
+
+#: modules/shortcode-list.php:170
+msgid "Copied"
+msgstr "Copiado"
+
+#: modules/shortcode-list.php:170
+msgid "Copy it from here:"
+msgstr "Cópialo desde aquí:"
+
+#: modules/shortcode-list.php:186
+msgid "Choose one, adjust its options and copy it to paste it in any entry, page or text widget. In the classic editor, the “Insert shortcode” button does it for you."
+msgstr "Elige uno, ajusta sus opciones y cópialo para pegarlo en cualquier entrada, página o widget de texto. En el editor clásico, el botón «Insertar shortcode» lo hace por ti."
+
+#: modules/shortcode-list.php:187
+msgid "Copy"
+msgstr "Copiar"
+
+#: modules/shortcode-list.php:197
+#: modules/shortcode-list.php:210
+msgid "Insert shortcode"
+msgstr "Insertar shortcode"
+
+#: modules/shortcode-list.php:211
+msgid "Insert"
+msgstr "Insertar"
+
+#: modules/svg.php:72
+msgid "This SVG file cannot be cleaned, so it has not been uploaded."
+msgstr "Este archivo SVG no se puede limpiar, así que no se ha subido."
+
+#: modules/taxonomies-field.php:40
+msgid "Name in the menu"
+msgstr "Nombre en el menú"
+
+#: modules/taxonomies-field.php:41
+msgid "See all"
+msgstr "Ver todos"
+
+#: modules/taxonomies-field.php:43
+msgid "Edit"
+msgstr "Editar"
+
+#: modules/taxonomies-field.php:44
+msgid "View"
+msgstr "Ver"
+
+#: modules/taxonomies-field.php:45
+msgid "Update"
+msgstr "Actualizar"
+
+#: modules/taxonomies-field.php:46
+msgid "Add"
+msgstr "Añadir"
+
+#: modules/taxonomies-field.php:47
+msgid "Name of the new one"
+msgstr "Nombre del nuevo"
+
+#: modules/taxonomies-field.php:48
+msgid "Parent"
+msgstr "Superior"
+
+#: modules/taxonomies-field.php:49
+msgid "Separate with commas"
+msgstr "Separar con comas"
+
+#: modules/taxonomies-field.php:51
+msgid "None found"
+msgstr "No se encuentra ninguno"
+
+#: modules/taxonomies-field.php:62
+msgid "Newest first"
+msgstr "Primero las más recientes"
+
+#: modules/taxonomies-field.php:63
+msgid "Oldest first"
+msgstr "Primero las más antiguas"
+
+#: modules/taxonomies-field.php:64
+msgid "Last updated first"
+msgstr "Primero las últimas actualizadas"
+
+#: modules/taxonomies-field.php:65
+msgid "By title"
+msgstr "Por título"
+
+#: modules/taxonomies-field.php:66
+msgid "Most viewed first"
+msgstr "Primero las más vistas"
+
+#. translators: %s: name of the taxonomy.
+#: modules/taxonomies-field.php:94
+#, php-format
+msgid "“%s” has not been added: its identifier is already in use or reserved by WordPress. Choose another identifier."
+msgstr "«%s» no se ha añadido: su identificador ya está en uso o lo reserva WordPress. Elige otro identificador."
+
+#: modules/taxonomies-field.php:151
+msgid "Plural name"
+msgstr "Nombre en plural"
+
+#: modules/taxonomies-field.php:151
+msgid "For example: Brands"
+msgstr "Por ejemplo: Marcas"
+
+#: modules/taxonomies-field.php:152
+msgid "Singular name"
+msgstr "Nombre en singular"
+
+#: modules/taxonomies-field.php:152
+msgid "For example: Brand"
+msgstr "Por ejemplo: Marca"
+
+#: modules/taxonomies-field.php:153
+msgid "Address on the site"
+msgstr "Dirección en la web"
+
+#: modules/taxonomies-field.php:153
+msgid "If you leave it empty, the plural name is used."
+msgstr "Si la dejas vacía, se usa el nombre en plural."
+
+#: modules/taxonomies-field.php:153
+msgid "If you change it, the current addresses stop working."
+msgstr "Si la cambias, las direcciones actuales dejan de funcionar."
+
+#: modules/taxonomies-field.php:155
+msgid "Identifier"
+msgstr "Identificador"
+
+#: modules/taxonomies-field.php:155
+msgid "Optional. It cannot be changed later. To recover a taxonomy created with another plugin, write its identifier here."
+msgstr "Opcional. No se puede cambiar después. Para recuperar una taxonomía creada con otro plugin, escribe aquí su identificador."
+
+#: modules/taxonomies-field.php:162
+msgid "It can have levels, like categories"
+msgstr "Puede tener niveles, como las categorías"
+
+#: modules/taxonomies-field.php:163
+msgid "Show a column in the lists of entries"
+msgstr "Mostrar una columna en las listas de contenido"
+
+#: modules/taxonomies-field.php:164
+msgid "Everyone who writes on the site can create, edit and delete its terms"
+msgstr "Todas las personas que escriben en la web pueden crear, editar y borrar sus términos"
+
+#: modules/taxonomies-field.php:170
+msgid "Pages on the site"
+msgstr "Páginas en el sitio"
+
+#: modules/taxonomies-field.php:171
+msgid "Each term has its own page, visible to everyone"
+msgstr "Cada término tiene su propia página, visible para todos"
+
+#: modules/taxonomies-field.php:172
+msgid "Include the upper level in the address, if it has levels"
+msgstr "Incluir el nivel superior en la dirección, si tiene niveles"
+
+#: modules/taxonomies-field.php:173
+msgid "Put before it the fixed part of the permalinks, if there is one"
+msgstr "Poner delante la parte fija de los enlaces permanentes, si la hay"
+
+#: modules/taxonomies-field.php:174
+msgid "Its terms can be added to the menus"
+msgstr "Sus términos se pueden añadir a los menús"
+
+#: modules/taxonomies-field.php:175
+msgid "It can be used in the tag cloud"
+msgstr "Se puede usar en la nube de etiquetas"
+
+#: modules/taxonomies-field.php:176
+msgid "Order of the entries"
+msgstr "Orden de las entradas"
+
+#: modules/taxonomies-field.php:177
+msgid "Entries per page"
+msgstr "Entradas por página"
+
+#: modules/taxonomies-field.php:177
+msgid "0 to use the number of the reading settings."
+msgstr "0 para usar el número de los ajustes de lectura."
+
+#: modules/taxonomies-field.php:178
+msgid "Use in the admin area"
+msgstr "Uso en el panel"
+
+#: modules/taxonomies-field.php:179
+msgid "Description"
+msgstr "Descripción"
+
+#: modules/taxonomies-field.php:179
+msgid "Optional. Some themes show it."
+msgstr "Opcional. Algunos temas la muestran."
+
+#: modules/taxonomies-field.php:180
+msgid "Default term"
+msgstr "Término por defecto"
+
+#: modules/taxonomies-field.php:180
+msgid "Optional. Entries saved without any term get this one, as happens with “Uncategorized”."
+msgstr "Opcional. Las entradas que se guarden sin ningún término reciben este, como pasa con «Sin categoría»."
+
+#: modules/taxonomies-field.php:181
+msgid "Filter the lists of entries by its terms"
+msgstr "Filtrar las listas de entradas por sus términos"
+
+#: modules/taxonomies-field.php:182
+msgid "Show it in quick edit"
+msgstr "Mostrarla en la edición rápida"
+
+#: modules/taxonomies-field.php:183
+msgid "Available in the block editor and for other applications"
+msgstr "Disponible en el editor de bloques y para otras aplicaciones"
+
+#: modules/taxonomies-field.php:184
+msgid "Everyone who writes on the site can assign its terms to their entries"
+msgstr "Todos los que escriben en el sitio pueden asignar sus términos a sus entradas"
+
+#: modules/taxonomies-field.php:190
+msgid "Texts"
+msgstr "Textos"
+
+#: modules/taxonomies-field.php:190
+msgid "They are made from the names. Write only those you want to change."
+msgstr "Se forman a partir de los nombres. Escribe solo los que quieras cambiar."
+
+#: modules/taxonomies-field.php:193
+msgid "Remove this taxonomy from the site when saving (its terms are kept in the database)"
+msgstr "Quitar esta taxonomía de la web al guardar (sus términos se conservan en la base de datos)"
+
+#: modules/taxonomies-field.php:195
+msgid "See its terms"
+msgstr "Ver sus términos"
+
+#: modules/taxonomies-field.php:198
+msgid "Add a taxonomy"
+msgstr "Añadir una taxonomía"
+
+#. translators: %s: name of the taxonomy, plural.
+#: modules/taxonomies.php:68
+#, php-format
+msgid "Search %s"
+msgstr "Buscar %s"
+
+#. translators: %s: name of the taxonomy, plural.
+#: modules/taxonomies.php:70
+#, php-format
+msgid "Popular: %s"
+msgstr "%s: lo más usado"
+
+#. translators: %s: name of the taxonomy, plural.
+#: modules/taxonomies.php:72
+#: modules/taxonomies.php:148
+#, php-format
+msgid "All: %s"
+msgstr "%s: lista completa"
+
+#. translators: %s: name of the taxonomy, singular.
+#: modules/taxonomies.php:74
+#, php-format
+msgid "Parent %s"
+msgstr "%s superior"
+
+#. translators: %s: name of the taxonomy, singular.
+#: modules/taxonomies.php:76
+#, php-format
+msgid "Parent %s:"
+msgstr "%s superior:"
+
+#. translators: %s: name of the taxonomy, singular.
+#: modules/taxonomies.php:78
+#, php-format
+msgid "Edit %s"
+msgstr "Editar %s"
+
+#. translators: %s: name of the taxonomy, singular.
+#: modules/taxonomies.php:80
+#, php-format
+msgid "View %s"
+msgstr "Ver %s"
+
+#. translators: %s: name of the taxonomy, singular.
+#: modules/taxonomies.php:82
+#, php-format
+msgid "Update %s"
+msgstr "Actualizar %s"
+
+#. translators: %s: name of the taxonomy, singular.
+#: modules/taxonomies.php:84
+#, php-format
+msgid "Add %s"
+msgstr "Añadir %s"
+
+#. translators: %s: name of the taxonomy, singular.
+#: modules/taxonomies.php:86
+#, php-format
+msgid "Name of the new %s"
+msgstr "Nombre (%s)"
+
+#. translators: %s: name of the taxonomy, plural.
+#: modules/taxonomies.php:88
+#, php-format
+msgid "Separate %s with commas"
+msgstr "Separa %s con comas"
+
+#. translators: %s: name of the taxonomy, plural.
+#: modules/taxonomies.php:90
+#, php-format
+msgid "Add or remove %s"
+msgstr "Añadir o quitar %s"
+
+#. translators: %s: name of the taxonomy, plural.
+#: modules/taxonomies.php:92
+#, php-format
+msgid "Most used: %s"
+msgstr "Más usados: %s"
+
+#. translators: %s: name of the taxonomy, plural.
+#: modules/taxonomies.php:94
+#, php-format
+msgid "No %s found."
+msgstr "No se han encontrado %s."
+
+#. translators: %s: name of the taxonomy, plural.
+#: modules/taxonomies.php:96
+#, php-format
+msgid "No %s"
+msgstr "Sin %s"
+
+#. translators: %s: name of the taxonomy, plural.
+#: modules/taxonomies.php:98
+#, php-format
+msgid "List navigation: %s"
+msgstr "Navegación por la lista: %s"
+
+#. translators: %s: name of the taxonomy, plural.
+#: modules/taxonomies.php:100
+#, php-format
+msgid "List: %s"
+msgstr "Lista: %s"
+
+#. translators: %s: name of the taxonomy, plural.
+#: modules/taxonomies.php:102
+#, php-format
+msgid "← Back to %s"
+msgstr "← Volver a %s"
+
+#: modules/toc.php:153
+msgid "A list with the headings of the entry."
+msgstr "Un índice con los títulos del texto."
+
+#: modules/toc.php:185
+msgid "It can be collapsed"
+msgstr "Se puede plegar"
+
+#: modules/toc.php:186
+msgid "Show it collapsed at first"
+msgstr "Mostrarlo plegado al principio"
+
+#: modules/video-thumbnails.php:101
+msgid "Set video image"
+msgstr "Poner imagen del vídeo"
+
+#. translators: %d: number of posts.
+#: modules/video-thumbnails.php:124
+#, php-format
+msgid "Posts with a new image: %d."
+msgstr "Entradas con imagen nueva: %d."
+
+#: modules/video.php:52
+msgid "This video has no address."
+msgstr "Este vídeo no tiene dirección."
+
+#: modules/widget-visibility.php:17
+msgid "Hide on the posts page"
+msgstr "Ocultar en la página de entradas"
+
+#: modules/widget-visibility.php:18
+msgid "Hide on the 404 error page"
+msgstr "Ocultar en la página de error 404"
+
+#: modules/widget-visibility.php:19
+msgid "Hide on the search results"
+msgstr "Ocultar en los resultados de búsqueda"
+
+#: modules/widget-visibility.php:20
+msgid "Hide on the author archives"
+msgstr "Ocultar en los archivos de autor"
+
+#: modules/widget-visibility.php:21
+msgid "Hide on the date archives"
+msgstr "Ocultar en los archivos por fecha"
+
+#: modules/widget-visibility.php:22
+msgid "Hide on the tag archives"
+msgstr "Ocultar en los archivos de etiquetas"
+
+#: modules/widget-visibility.php:23
+msgid "Hide on mobile devices (takes priority over the rest)"
+msgstr "Ocultar en móviles (tiene prioridad sobre lo demás)"
+
+#: modules/widget-visibility.php:24
+msgid "Hide on computers (takes priority over the rest)"
+msgstr "Ocultar en ordenadores (tiene prioridad sobre lo demás)"
+
+#: modules/widget-visibility.php:155
+msgid "Show"
+msgstr "Mostrar"
+
+#: modules/widget-visibility.php:156
+msgid "Hide"
+msgstr "Ocultar"
+
+#: modules/widget-visibility.php:162
+msgid "Visibility: with rules"
+msgstr "Visibilidad: con reglas"
+
+#: modules/widget-visibility.php:162
+msgid "Visibility: always visible"
+msgstr "Visibilidad: siempre visible"
+
+#: modules/widget-visibility.php:165
+msgid "Front page"
+msgstr "Portada"
+
+#: modules/widget-visibility.php:166
+msgid "Enable the front page rule"
+msgstr "Activar la regla de portada"
+
+#: modules/widget-visibility.php:167
+msgid "Show only"
+msgstr "Mostrar solo"
+
+#: modules/widget-visibility.php:167
+msgid "Front page rule"
+msgstr "Regla de portada"
+
+#: modules/widget-visibility.php:167
+msgid "on the front page"
+msgstr "en la portada"
+
+#: modules/widget-visibility.php:169
+msgid "Posts and categories"
+msgstr "Entradas y categorías"
+
+#: modules/widget-visibility.php:170
+msgid "Enable the category rule"
+msgstr "Activar la regla de categorías"
+
+#: modules/widget-visibility.php:171
+msgid "Category rule"
+msgstr "Regla de categorías"
+
+#: modules/widget-visibility.php:171
+msgid "on these categories and their posts:"
+msgstr "en estas categorías y sus entradas:"
+
+#: modules/widget-visibility.php:172
+msgid "All categories"
+msgstr "Todas las categorías"
+
+#: modules/widget-visibility.php:173
+msgid "Include the subcategories"
+msgstr "Incluir las subcategorías"
+
+#: modules/widget-visibility.php:181
+msgid "Pages"
+msgstr "Páginas"
+
+#: modules/widget-visibility.php:182
+msgid "Enable the page rule"
+msgstr "Activar la regla de páginas"
+
+#: modules/widget-visibility.php:183
+msgid "Page rule"
+msgstr "Regla de páginas"
+
+#: modules/widget-visibility.php:183
+msgid "on these pages:"
+msgstr "en estas páginas:"
+
+#: modules/widget-visibility.php:184
+msgid "All pages"
+msgstr "Todas las páginas"
+
+#: modules/widget-visibility.php:185
+msgid "Include the subpages"
+msgstr "Incluir las subpáginas"
+
+#: modules/widget-visibility.php:193
+msgid "Other screens"
+msgstr "Otras pantallas"
+
+#: templates/teaser-loop.php:13
+msgid "No entries found."
+msgstr "No se ha encontrado nada."

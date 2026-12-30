@@ -1,0 +1,58 @@
+/* Pocket Knife: the shortcodes in use, no JavaScript. */
+.pknife-u-clearfix::after, .pknife-row::after { content: ""; display: table; clear: both; }
+.pknife-u-trim > :first-child { margin-top: 0; }
+.pknife-u-trim > :last-child { margin-bottom: 0; }
+
+/* Rows and columns */
+.pknife-row { margin-bottom: 1.5em; }
+.pknife-row .pknife-column { box-sizing: border-box; float: left; margin: 0 0 0 4%; }
+.pknife-row .pknife-column:first-child, .pknife-row .pknife-column.pknife-column-size-1-1 { margin-left: 0; }
+.pknife-row .pknife-column.pknife-column-centered { float: none; margin-right: auto; margin-left: auto; }
+.pknife-row .pknife-column-size-1-1 { width: 100%; }
+.pknife-row .pknife-column-size-1-2 { width: 48%; }
+.pknife-row .pknife-column-size-1-3 { width: 30.66%; }
+.pknife-row .pknife-column-size-2-3 { width: 65.33%; }
+.pknife-row .pknife-column-size-1-4 { width: 22%; }
+.pknife-row .pknife-column-size-3-4 { width: 74%; }
+.pknife-row .pknife-column :is(img, iframe, embed, object) { max-width: 100%; }
+@media (max-width: 767px) {
+	.pknife-row .pknife-column { float: none; width: 100%; margin: 0; }
+	.pknife-row .pknife-column + .pknife-column { margin: 1.5rem 0 0; }
+}
+
+/* Box */
+.pknife-box { margin: 0 0 1.5em; border: 2px solid var(--pknife-color); border-color: color-mix(in srgb, var(--pknife-color) 72%, #000); border-radius: var(--pknife-radius); }
+.pknife-box-title { padding: .5em 1em; border-radius: var(--pknife-inner) var(--pknife-inner) 0 0; background: var(--pknife-color); color: var(--pknife-title); font-size: 1.1em; font-weight: 700; }
+.pknife-box-content { padding: 1em; border-radius: 0 0 var(--pknife-inner) var(--pknife-inner); background-color: #fff; color: #444; }
+
+/* Quote */
+.pknife-quote-style-default { position: relative; margin: 0 0 1.5em; padding: .5em 3em; border: 0; font-style: italic; }
+.pknife-quote-style-default::before, .pknife-quote-style-default::after { position: absolute; color: #ccc; font: 700 3em/1 Georgia, serif; }
+.pknife-quote-style-default::before { content: "“"; top: 0; left: 0; }
+.pknife-quote-style-default::after { content: "”"; right: 0; bottom: -.4em; }
+.pknife-quote-cite { display: block; text-align: right; font-style: normal; }
+.pknife-quote-cite::before { content: "— "; }
+
+/* Accordion */
+.pknife-accordion, .pknife-spoiler { margin-bottom: 1.5em; }
+.pknife-accordion .pknife-spoiler { margin-bottom: .5em; }
+.pknife-spoiler-title { position: relative; padding: 7px 0 7px 27px; font-size: 13px; font-weight: 700; line-height: 20px; list-style: none; cursor: pointer; }
+.pknife-spoiler-title::-webkit-details-marker { display: none; }
+.pknife-spoiler-title::before { content: "+"; position: absolute; left: 0; width: 20px; font-size: 18px; text-align: center; }
+.pknife-spoiler[open] > .pknife-spoiler-title::before { content: "−"; }
+.pknife-spoiler-title:focus-visible { outline: 1px dotted currentColor; }
+.pknife-spoiler-content { padding: 1em 0 1em 27px; }
+
+/* Slider */
+.pknife-slider { display: flex; gap: 8px; margin: 0 auto 1.5em; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; }
+.pknife-slider:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+.pknife-slider-slide { position: relative; flex: 0 0 94%; margin: 0; scroll-snap-align: center; }
+.pknife-slider-slide img { display: block; width: 100%; height: auto; aspect-ratio: var(--pknife-ratio); object-fit: cover; }
+.pknife-slider-slide-title { position: absolute; bottom: 20px; left: 20px; max-width: 90%; padding: 5px 10px; border-radius: 5px; background: rgba(0, 0, 0, .6); color: #fff; line-height: 1.3; }
+
+/* Post list, teaser template */
+.pknife-entries-teaser-loop .pknife-entry { margin-bottom: 1.5em; line-height: 1.2; }
+.pknife-entries-teaser-loop .pknife-entry::after { content: ""; display: table; clear: both; }
+.pknife-entries-teaser-loop .pknife-entry-thumbnail { float: left; width: 56px; height: 56px; margin: 0 1em 0 0; }
+.pknife-entries-teaser-loop .pknife-entry-thumbnail img { display: block; max-width: 100%; max-height: 100%; margin: 0; padding: 2px; border: 1px solid #ccc; border-radius: 5px; }
+.pknife-entries-teaser-loop h2.pknife-entry-title { margin: 0; padding: 0; border: 0; font-size: .9em; font-weight: 400; }

@@ -1,0 +1,35 @@
+/* Pocket Knife: settings page. */
+.pknife-settings form { max-width: 60em; }
+.pknife-settings h2 { margin: 2em 0 .75em; }
+.pknife-card { margin: 0 0 .75em; padding: 1em 1.25em; background: #fff; border: 1px solid #c3c4c7; border-radius: 4px; }
+.pknife-card > p { margin: .4em 0 0 3.5em; color: #50575e; }
+.pknife-switch { display: flex; align-items: center; gap: .75em; font-size: 14px; }
+.pknife-switch input[type="checkbox"] { flex: none; appearance: none; position: relative; width: 2.6em; height: 1.4em; margin: 0; border: 0; border-radius: 1em; background: #8c8f94; box-shadow: none; transition: background .15s; }
+.pknife-switch input[type="checkbox"]::before { content: ""; position: absolute; top: .2em; left: .2em; float: none; width: 1em; height: 1em; margin: 0; border-radius: 50%; background: #fff; transition: left .15s; }
+.pknife-switch input[type="checkbox"]:checked { background: #2271b1; }
+.pknife-switch input[type="checkbox"]:checked::before { content: ""; left: 1.4em; width: 1em; height: 1em; margin: 0; }
+.pknife-switch input[type="checkbox"]:focus-visible { outline: 2px solid #2271b1; outline-offset: 2px; }
+.pknife-card details { margin: .6em 0 0 3.5em; }
+.pknife-card summary { width: fit-content; color: #2271b1; cursor: pointer; }
+.pknife-card:has(.pknife-switch input:not(:checked)) details { display: none; }
+.pknife-field { margin: 1em 0 0; padding: 0; border: 0; }
+.pknife-field legend, .pknife-label { display: block; margin-bottom: .35em; padding: 0; font-weight: 600; }
+.pknife-option { display: block; margin: .3em 0; }
+.pknife-card .pknife-warning { color: #8a2424; }
+.pknife-save { position: sticky; bottom: 0; padding: 1em 0; background: #f0f0f1; }
+@media (prefers-reduced-motion: reduce) { .pknife-switch input, .pknife-switch input::before { transition: none !important; } }
+
+.pknife-card details.pknife-taxonomy { margin: .75em 0 0; padding: .75em 1em; border: 1px solid #c3c4c7; border-radius: 4px; }
+.pknife-taxonomy details { margin-left: 0; }
+
+/* List of shortcodes: page and window. */
+.pknife-shortcodes { max-width: 50em; }
+dialog.pknife-shortcodes { box-sizing: border-box; width: min(50em, 94vw); max-height: 86vh; padding: 0 1.5em 1.5em; overflow: auto; border: 0; border-radius: 6px; box-shadow: 0 5px 30px rgba(0, 0, 0, .4); }
+dialog.pknife-shortcodes::backdrop { background: rgba(0, 0, 0, .6); }
+.pknife-sc-head { position: sticky; top: 0; z-index: 1; display: flex; align-items: center; justify-content: space-between; padding: 1em 0; background: #fff; border-bottom: 1px solid #dcdcde; }
+.pknife-sc-head h1 { margin: 0; padding: 0; font-size: 1.4em; }
+.pknife-shortcodes h2 { margin: 1.5em 0 .5em; padding: 0; font-size: 1.1em; }
+.pknife-sc { margin: 0 0 .4em; padding: .6em .9em; background: #fff; border: 1px solid #c3c4c7; border-radius: 4px; }
+.pknife-sc summary { cursor: pointer; }
+.pknife-sc-text { display: block; margin: .25em 0 0 1em; color: #50575e; }
+.pknife-sc-open .dashicons { width: 18px; height: 18px; margin-top: -2px; font-size: 18px; vertical-align: middle; }
