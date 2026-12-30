@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Pocket Knife
  * Description:       The functions a blog needs in a single, light plugin: custom taxonomies, view counter, share buttons, related posts, table of contents, galleries, widgets, maintenance page and more. Switch on only what you use.
- * Version:           0.8.2
+ * Version:           0.8.3
  * Requires at least: 6.5
  * Requires PHP:      8.1
  * Author:            hanschristian
@@ -15,7 +15,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'PKNIFE_VERSION', '0.8.2' );
+define( 'PKNIFE_VERSION', '0.8.3' );
 define( 'PKNIFE_DIR', plugin_dir_path( __FILE__ ) );
 define( 'PKNIFE_URL', plugin_dir_url( __FILE__ ) );
 

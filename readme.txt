@@ -2,9 +2,9 @@
 Contributors: hanschristian
 Tags: custom taxonomies, post views, related posts, table of contents, widgets
 Requires at least: 6.5
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 0.8.2
+Stable tag: 0.8.3
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -51,6 +51,9 @@ Its data is kept. If you switch it on again, everything is as you left it.
 Each file is cleaned when it is uploaded with the svg-sanitize library, by Daryll Doyle (GPL-2.0-or-later), and those that cannot be cleaned are refused. By default only administrators can upload them.
 
 == Changelog ==
+
+= 0.8.3 =
+* Fixes from the automated review of WordPress.org.
 
 = 0.8.2 =
 * The settings are now under the Settings menu.

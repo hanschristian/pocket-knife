@@ -360,7 +360,7 @@ add_action( 'admin_post_pknife_views_import', 'pknife_views_handle_import' );
  */
 function pknife_views_handle_import() {
 	if ( ! current_user_can( 'manage_options' ) ) {
-		wp_die( __( 'You are not allowed to do this.', 'pocket-knife' ), 403 );
+		wp_die( esc_html__( 'You are not allowed to do this.', 'pocket-knife' ), 403 );
 	}
 	check_admin_referer( 'pknife_views_import' );
 	update_option( 'pknife_views_legacy', empty( $_POST['legacy'] ) ? 0 : 1, false );
