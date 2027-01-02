@@ -6,12 +6,18 @@
 
 defined( 'ABSPATH' ) || exit;
 
+require_once PKNIFE_DIR . 'modules/feeds.php';
+require_once PKNIFE_DIR . 'modules/entries.php';
+require_once PKNIFE_DIR . 'modules/slider.php';
+require_once PKNIFE_DIR . 'modules/site-data.php';
+require_once PKNIFE_DIR . 'modules/shortcode-list.php';
+
 // After the theme styles.
 add_action(
 	'wp_enqueue_scripts',
 	function () {
 		$post = is_singular() ? get_queried_object() : null;
-		if ( $post instanceof WP_Post && str_contains( $post->post_content, '[pknife_' ) ) {
+		if ( $post instanceof WP_Post && str_contains( $post->post_content, '[pocket_' ) ) {
 			wp_enqueue_style( 'pknife-shortcodes', PKNIFE_URL . 'assets/shortcodes.css', array(), PKNIFE_VERSION );
 		}
 	},
@@ -21,27 +27,13 @@ add_action(
 // Their content is texturized once, by pknife_sc_content().
 add_filter(
 	'no_texturize_shortcodes',
-	fn( $tags ) => array_merge( $tags, array( 'pknife_row', 'pknife_column', 'pknife_box', 'pknife_quote', 'pknife_spoiler' ) )
+	fn( $tags ) => array_merge( $tags, array( 'pocket_row', 'pocket_column', 'pocket_box', 'pocket_quote', 'pocket_spoiler' ) )
 );
 
-foreach ( array(
-	'columns'   => array( 'row', 'column' ),
-	'box'       => array( 'box' ),
-	'quote'     => array( 'quote' ),
-	'accordion' => array( 'accordion', 'spoiler' ),
-	'slider'    => array( 'slider' ),
-	'posts'     => array( 'posts' ),
-	'feed'      => array( 'feed' ),
-) as $pknife_sc_group => $pknife_sc_tags ) {
-	foreach ( $pknife_sc_tags as $pknife_sc_tag ) {
-		if ( in_array( $pknife_sc_group, pknife_get( 'shortcodes', 'tags' ), true ) ) {
-			add_shortcode( 'pknife_' . $pknife_sc_tag, 'pknife_sc_' . $pknife_sc_tag );
-		} else {
-			pknife_plain_shortcodes( array( 'pknife_' . $pknife_sc_tag ) );
-		}
-	}
+foreach ( array( 'row', 'column', 'box', 'quote', 'accordion', 'spoiler', 'slider', 'posts', 'feed' ) as $pknife_sc_tag ) {
+	add_shortcode( 'pocket_' . $pknife_sc_tag, 'pknife_sc_' . $pknife_sc_tag );
 }
-unset( $pknife_sc_group, $pknife_sc_tags, $pknife_sc_tag );
+unset( $pknife_sc_tag );
 
 /*
  * The editor wraps every line in paragraphs, also those that only hold a
@@ -51,8 +43,8 @@ add_filter(
 	'the_content',
 	fn( $content ) => preg_replace(
 		array(
-			'~<p>(\[/?pknife_(?:row|column|box|quote|accordion|spoiler|slider|posts|feed)\b)~',
-			'~(\[/?pknife_(?:row|column|box|quote|accordion|spoiler|slider|posts|feed)\b[^\]]*\])(?:</p>|<br />)~',
+			'~<p>(\[/?pocket_(?:row|column|box|quote|accordion|spoiler|slider|posts|feed)\b)~',
+			'~(\[/?pocket_(?:row|column|box|quote|accordion|spoiler|slider|posts|feed)\b[^\]]*\])(?:</p>|<br />)~',
 		),
 		'$1',
 		(string) $content
@@ -79,7 +71,7 @@ function pknife_sc_class( $base, $extra ) {
 }
 
 function pknife_sc_row( $atts, $content = null ) {
-	$atts = shortcode_atts( array( 'class' => '' ), $atts, 'pknife_row' );
+	$atts = shortcode_atts( array( 'class' => '' ), $atts, 'pocket_row' );
 	return '<div class="' . pknife_sc_class( 'pknife-row', $atts['class'] ) . '">' . pknife_sc_content( $content ) . '</div>';
 }
 
@@ -91,7 +83,7 @@ function pknife_sc_column( $atts, $content = null ) {
 			'class'  => '',
 		),
 		$atts,
-		'pknife_column'
+		'pocket_column'
 	);
 	$base = 'pknife-column pknife-column-size-' . str_replace( '/', '-', $atts['size'] ) . ( 'yes' === $atts['center'] ? ' pknife-column-centered' : '' );
 	return '<div class="' . pknife_sc_class( $base, $atts['class'] ) . '"><div class="pknife-column-inner pknife-u-clearfix pknife-u-trim">' . pknife_sc_content( $content ) . '</div></div>';
@@ -107,7 +99,7 @@ function pknife_sc_box( $atts, $content = null ) {
 			'class'       => '',
 		),
 		$atts,
-		'pknife_box'
+		'pocket_box'
 	);
 	$color  = sanitize_hex_color( $atts['box_color'] ) ?: '#333333';
 	$text   = sanitize_hex_color( $atts['title_color'] ) ?: '#ffffff';
@@ -126,7 +118,7 @@ function pknife_sc_quote( $atts, $content = null ) {
 			'class' => '',
 		),
 		$atts,
-		'pknife_quote'
+		'pocket_quote'
 	);
 	$cite = wp_kses_post( $atts['cite'] );
 	if ( '' !== $cite && $atts['url'] ) {
@@ -151,7 +143,7 @@ function pknife_sc_accordion_name( $set = null ) {
 }
 
 function pknife_sc_accordion( $atts, $content = null ) {
-	$atts     = shortcode_atts( array( 'class' => '' ), $atts, 'pknife_accordion' );
+	$atts     = shortcode_atts( array( 'class' => '' ), $atts, 'pocket_accordion' );
 	$previous = pknife_sc_accordion_name();
 	pknife_sc_accordion_name( wp_unique_id( 'pknife-accordion-' ) );
 	$html = do_shortcode( (string) $content );
@@ -168,7 +160,7 @@ function pknife_sc_spoiler( $atts, $content = null ) {
 			'class'  => '',
 		),
 		$atts,
-		'pknife_spoiler'
+		'pocket_spoiler'
 	);
 	$name   = pknife_sc_accordion_name();
 	$anchor = str_replace( array( ' ', '#' ), '', $atts['anchor'] );
@@ -187,49 +179,12 @@ function pknife_sc_spoiler( $atts, $content = null ) {
 }
 
 /**
- * Slider as a strip of images that scrolls and snaps one image at a time.
- */
-function pknife_sc_slider( $atts ) {
-	$atts = shortcode_atts(
-		array(
-			'source' => '',
-			'width'  => '600',
-			'height' => '300',
-			'title'  => 'yes',
-			'class'  => '',
-		),
-		$atts,
-		'pknife_slider'
-	);
-	if ( ! preg_match( '/media:\s*([\d,\s]+)/', $atts['source'], $match ) ) {
-		return '';
-	}
-	$slides = '';
-	foreach ( wp_parse_id_list( $match[1] ) as $id ) {
-		$title = get_the_title( $id );
-		$alt   = trim( (string) get_post_meta( $id, '_wp_attachment_image_alt', true ) );
-		$image = wp_get_attachment_image( $id, 'large', false, array( 'alt' => '' !== $alt ? $alt : $title ) );
-		if ( $image ) {
-			$slides .= '<figure class="pknife-slider-slide">' . $image
-				. ( 'yes' === $atts['title'] && $title ? '<figcaption class="pknife-slider-slide-title">' . esc_html( $title ) . '</figcaption>' : '' ) . '</figure>';
-		}
-	}
-	if ( '' === $slides ) {
-		return '';
-	}
-	$width  = max( 1, absint( $atts['width'] ) );
-	$height = max( 1, absint( $atts['height'] ) );
-	return '<div class="' . pknife_sc_class( 'pknife-slider', $atts['class'] ) . '" style="max-width:' . $width . 'px;--pknife-ratio:' . $width . '/' . $height . '" tabindex="0" role="region" aria-label="' . esc_attr__( 'Image gallery', 'pocket-knife' ) . '">' . $slides . '</div>';
-}
-
-/**
- * List of posts drawn by a template: the ones in the theme's templates folder
- * first, then the ones in this plugin.
+ * List of entries, with one of the designs of modules/entries.php.
  */
 function pknife_sc_posts( $atts ) {
 	$atts = shortcode_atts(
 		array(
-			'template'       => 'templates/default-loop.php',
+			'template'       => 'teaser',
 			'posts_per_page' => get_option( 'posts_per_page' ),
 			'post_type'      => 'post',
 			'post_status'    => 'publish',
@@ -241,7 +196,7 @@ function pknife_sc_posts( $atts ) {
 			'class_single'   => '',
 		),
 		$atts,
-		'pknife_posts'
+		'pocket_posts'
 	);
 
 	$args  = array(
@@ -263,21 +218,11 @@ function pknife_sc_posts( $atts ) {
 		);
 	}
 
-	$file     = 'templates/' . sanitize_file_name( basename( $atts['template'], '.php' ) ) . '.php';
-	$template = locate_template( $file );
-	if ( ! $template ) {
-		$template = PKNIFE_DIR . $file;
-	}
-	if ( ! is_file( $template ) ) {
-		$template = PKNIFE_DIR . 'templates/teaser-loop.php';
+	if ( 'post_votes' === $args['orderby'] ) {
+		$args = array_merge( $args, function_exists( 'pknife_votes_query' ) ? pknife_votes_query() : array( 'orderby' => 'date' ) );
 	}
 
-	// The templates read $atts and $posts.
-	$posts = new WP_Query( $args );
-	ob_start();
-	include $template;
-	wp_reset_postdata();
-	return ob_get_clean();
+	return pknife_entries( new WP_Query( $args ), $atts );
 }
 
 function pknife_sc_feed( $atts ) {
@@ -288,15 +233,7 @@ function pknife_sc_feed( $atts ) {
 			'class' => '',
 		),
 		$atts,
-		'pknife_feed'
+		'pocket_feed'
 	);
-	$feed = fetch_feed( esc_url_raw( wp_specialchars_decode( $atts['url'] ) ) );
-	if ( is_wp_error( $feed ) ) {
-		return '';
-	}
-	$items = '';
-	foreach ( $feed->get_items( 0, absint( $atts['limit'] ) ) as $item ) {
-		$items .= '<li><a href="' . esc_url( $item->get_permalink() ) . '">' . wp_kses_post( $item->get_title() ) . '</a></li>';
-	}
-	return $items ? '<ul class="' . pknife_sc_class( 'pknife-feed', $atts['class'] ) . '">' . $items . '</ul>' : '';
+	return pknife_feed_list( $atts['url'], min( 50, absint( $atts['limit'] ) ), false, $atts['class'] );
 }

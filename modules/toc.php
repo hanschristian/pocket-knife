@@ -80,7 +80,7 @@ add_filter(
 );
 
 // The list is only known once the whole post is rendered, so a mark holds its place.
-add_shortcode( 'pknife_toc', fn() => '<!--pknife-toc-->' );
+add_shortcode( 'pocket_toc', fn() => '<!--pknife-toc-->' );
 
 /**
  * Options set in the plugin's page.

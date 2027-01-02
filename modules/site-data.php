@@ -14,7 +14,7 @@ defined( 'ABSPATH' ) || exit;
  * @param int    $count The number.
  */
 function pknife_count_wrap( $key, $count ) {
-	return '<span class="pknife-count-' . esc_attr( $key ) . '">' . ( pknife_get( 'blog-stats', 'separator' ) ? esc_html( number_format_i18n( (int) $count ) ) : (int) $count ) . '</span>';
+	return '<span class="pknife-count-' . esc_attr( $key ) . '">' . esc_html( number_format_i18n( (int) $count ) ) . '</span>';
 }
 
 /**
@@ -57,19 +57,6 @@ function pknife_data_time( $time, $format = '', $class = '' ) {
 function pknife_data_post( $atts ) {
 	$post = get_post( absint( $atts['id'] ) ?: null );
 	return $post && ( ! absint( $atts['id'] ) || ( 'publish' === $post->post_status && is_post_type_viewable( $post->post_type ) ) ) ? $post : null;
-}
-
-/**
- * List of links to entries.
- *
- * @param array $args WP_Query arguments.
- */
-function pknife_data_list( $args ) {
-	$items = '';
-	foreach ( get_posts( $args + array( 'post_status' => 'publish', 'suppress_filters' => false ) ) as $post ) {
-		$items .= '<li><a href="' . esc_url( get_permalink( $post ) ) . '">' . wp_kses_post( get_the_title( $post ) ) . '</a></li>';
-	}
-	return $items ? '<ul class="pknife-list">' . $items . '</ul>' : '';
 }
 
 /*
@@ -221,18 +208,6 @@ $pknife_data = array(
 	),
 
 	// Lists.
-	'latest_posts'      => array(
-		array( 'number' => 5 ),
-		fn( $a ) => pknife_data_list( array( 'numberposts' => min( 50, max( 1, absint( $a['number'] ) ) ) ) ),
-	),
-	'updated_posts'     => array(
-		array( 'number' => 5 ),
-		fn( $a ) => pknife_data_list( array( 'numberposts' => min( 50, max( 1, absint( $a['number'] ) ) ), 'orderby' => 'modified' ) ),
-	),
-	'random_posts'      => array(
-		array( 'number' => 1 ),
-		fn( $a ) => pknife_data_list( array( 'numberposts' => min( 50, max( 1, absint( $a['number'] ) ) ), 'orderby' => 'rand' ) ),
-	),
 	'terms'             => array(
 		array( 'tax' => 'category', 'number' => 20, 'order' => 'count', 'counts' => 'no' ),
 		function ( $a ) {
@@ -255,6 +230,6 @@ $pknife_data = array(
 );
 
 foreach ( $pknife_data as $pknife_tag => list( $pknife_defaults, $pknife_write ) ) {
-	add_shortcode( "pknife_$pknife_tag", fn( $atts ) => $pknife_write( shortcode_atts( $pknife_defaults, $atts, "pknife_$pknife_tag" ) ) );
+	add_shortcode( "pocket_$pknife_tag", fn( $atts ) => $pknife_write( shortcode_atts( $pknife_defaults, $atts, "pocket_$pknife_tag" ) ) );
 }
 unset( $pknife_data, $pknife_tag, $pknife_defaults, $pknife_write );

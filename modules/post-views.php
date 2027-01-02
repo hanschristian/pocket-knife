@@ -84,37 +84,30 @@ function pknife_get_post_views( $post = null ) {
 	return (int) $views;
 }
 
-// [pknife_views] prints the number of views; [pknife_views id="123"] those of another post.
+// [pocket_views] prints the number of views; [pocket_views id="123"] those of another post.
 add_shortcode(
-	'pknife_views',
+	'pocket_views',
 	function ( $atts ) {
-		$atts = shortcode_atts( array( 'id' => 0 ), $atts, 'pknife_views' );
+		$atts = shortcode_atts( array( 'id' => 0 ), $atts, 'pocket_views' );
 		return '<span class="pknife-views">' . esc_html( number_format_i18n( pknife_get_post_views( absint( $atts['id'] ) ?: null ) ) ) . '</span>';
 	}
 );
 
-// [pknife_total_views] prints the views of all the published entries together.
-add_shortcode(
-	'pknife_total_views',
-	function () {
-		global $wpdb;
-		$views = wp_cache_get( 'sum', 'pknife_views' );
-		if ( false === $views ) {
-			$views = (int) $wpdb->get_var( 'SELECT SUM(v.count) FROM ' . pknife_views_table() . " v INNER JOIN {$wpdb->posts} p ON p.ID = v.post_id AND p.post_status = 'publish' WHERE v.source = 'total' AND v.period = 0" ); // phpcs:ignore WordPress.DB
-			wp_cache_set( 'sum', $views, 'pknife_views', 5 * MINUTE_IN_SECONDS );
-		}
-		return '<span class="pknife-total-views">' . esc_html( number_format_i18n( $views ) ) . '</span>';
+/**
+ * Views of all the published entries together.
+ */
+function pknife_total_views() {
+	global $wpdb;
+	$views = wp_cache_get( 'sum', 'pknife_views' );
+	if ( false === $views ) {
+		$views = (int) $wpdb->get_var( 'SELECT SUM(v.count) FROM ' . pknife_views_table() . " v INNER JOIN {$wpdb->posts} p ON p.ID = v.post_id AND p.post_status = 'publish' WHERE v.source = 'total' AND v.period = 0" ); // phpcs:ignore WordPress.DB
+		wp_cache_set( 'sum', $views, 'pknife_views', 5 * MINUTE_IN_SECONDS );
 	}
-);
+	return (int) $views;
+}
 
-// [pknife_most_viewed number="5"] prints a list of links.
-add_shortcode(
-	'pknife_most_viewed',
-	function ( $atts ) {
-		$atts = shortcode_atts( array( 'number' => 5 ), $atts, 'pknife_most_viewed' );
-		return function_exists( 'pknife_data_list' ) ? pknife_data_list( array( 'numberposts' => min( 50, max( 1, absint( $atts['number'] ) ) ), 'orderby' => 'post_views' ) ) : '';
-	}
-);
+// [pocket_total_views] prints them.
+add_shortcode( 'pocket_total_views', fn() => '<span class="pknife-total-views">' . esc_html( number_format_i18n( pknife_total_views() ) ) . '</span>' );
 
 /**
  * Prints the counting image on posts and pages.

@@ -1,6 +1,6 @@
 <?php
 /**
- * Reading time: shortcode [pknife_reading_time] and pknife_reading_time() for themes.
+ * Reading time: shortcode [pocket_reading_time] and pknife_reading_time() for themes.
  */
 
 defined( 'ABSPATH' ) || exit;
@@ -17,7 +17,7 @@ function pknife_reading_time( $post_id = null ) {
 }
 
 add_shortcode(
-	'pknife_reading_time',
+	'pocket_reading_time',
 	function () {
 		$minutes = pknife_reading_time();
 		/* translators: %s: number of minutes. */

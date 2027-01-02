@@ -16,6 +16,7 @@ function pknife_posts_orders() {
 		'views'    => __( 'Most viewed of all time', 'pocket-knife' ),
 		'views-12' => __( 'Most viewed of the last year', 'pocket-knife' ),
 		'views-2'  => __( 'Most viewed of this month and the previous one', 'pocket-knife' ),
+		'votes'    => __( 'Most voted', 'pocket-knife' ),
 		'date'     => __( 'Latest', 'pocket-knife' ),
 		'comments' => __( 'Most commented', 'pocket-knife' ),
 		'random'   => __( 'Random', 'pocket-knife' ),
@@ -74,6 +75,7 @@ class Pknife_Posts_Widget extends WP_Widget {
 		'layout'        => 'list',
 		'show_date'     => 0,
 		'show_views'    => 0,
+		'show_votes'    => 0,
 		'show_category' => 0,
 	);
 
@@ -94,7 +96,7 @@ class Pknife_Posts_Widget extends WP_Widget {
 			__( 'Posts with image', 'pocket-knife' ),
 			array(
 				'classname'   => 'pknife-posts-widget',
-				'description' => __( 'The most viewed, the latest or the most commented posts.', 'pocket-knife' ),
+				'description' => __( 'The most viewed, the most voted, the latest or the most commented posts.', 'pocket-knife' ),
 			)
 		);
 	}
@@ -126,6 +128,8 @@ class Pknife_Posts_Widget extends WP_Widget {
 			if ( ! $query['post__in'] ) {
 				return array();
 			}
+		} elseif ( 'votes' === $params['order'] && function_exists( 'pknife_votes_query' ) ) {
+			$query = array_merge( $query, pknife_votes_query() );
 		} else {
 			$orders           = array(
 				'comments' => 'comment_count',
@@ -157,6 +161,10 @@ class Pknife_Posts_Widget extends WP_Widget {
 				$views  = pknife_get_post_views( $post );
 				$meta[] = esc_html( sprintf( /* translators: %s: number of views. */ _n( '%s view', '%s views', $views, 'pocket-knife' ), number_format_i18n( $views ) ) );
 			}
+			if ( $params['show_votes'] && function_exists( 'pknife_votes_query' ) ) {
+				$votes  = (int) get_post_meta( $post->ID, '_pknife_score', true );
+				$meta[] = esc_html( sprintf( /* translators: %s: number of votes. */ _n( '%s vote', '%s votes', $votes, 'pocket-knife' ), number_format_i18n( $votes ) ) );
+			}
 			$meta   = array_filter( $meta );
 			$items .= '<li><a href="' . esc_url( get_permalink( $post ) ) . '"><span class="pknife-posts-image">' . get_the_post_thumbnail( $post, $large ? 'medium_large' : 'thumbnail', array( 'alt' => '', 'loading' => 'lazy', 'sizes' => $large ? '(max-width: 600px) 100vw, 360px' : '80px' ) ) . '</span>'
 				. '<span class="pknife-posts-text"><span class="pknife-posts-title">' . wp_kses_post( get_the_title( $post ) ) . '</span>'
@@ -181,6 +189,7 @@ class Pknife_Posts_Widget extends WP_Widget {
 				'layout'        => isset( pknife_posts_layouts()[ $layout ] ) ? $layout : 'list',
 				'show_date'     => empty( $new_instance['show_date'] ) ? 0 : 1,
 				'show_views'    => empty( $new_instance['show_views'] ) ? 0 : 1,
+				'show_votes'    => empty( $new_instance['show_votes'] ) ? 0 : 1,
 				'show_category' => empty( $new_instance['show_category'] ) ? 0 : 1,
 			)
 		);
@@ -194,12 +203,16 @@ class Pknife_Posts_Widget extends WP_Widget {
 		if ( ! function_exists( 'pknife_views_table' ) ) {
 			echo '<p class="description">' . esc_html__( 'The view counter is switched off: the latest posts will be shown instead of the most viewed.', 'pocket-knife' ) . '</p>';
 		}
+		if ( ! function_exists( 'pknife_votes_query' ) ) {
+			echo '<p class="description">' . esc_html__( 'The votes on entries are switched off: the latest posts will be shown instead of the most voted.', 'pocket-knife' ) . '</p>';
+		}
 		pknife_widget_number( $this, 'number', __( 'Number of posts', 'pocket-knife' ), $params['number'], 1, 20 );
 		pknife_widget_select( $this, 'category', __( 'Category', 'pocket-knife' ), $params['category'], $categories );
 		pknife_widget_select( $this, 'layout', __( 'Design', 'pocket-knife' ), $params['layout'], pknife_posts_layouts() );
 		pknife_widget_check( $this, 'show_category', __( 'Show the category', 'pocket-knife' ), $params['show_category'] );
 		pknife_widget_check( $this, 'show_date', __( 'Show the date', 'pocket-knife' ), $params['show_date'] );
 		pknife_widget_check( $this, 'show_views', __( 'Show the views', 'pocket-knife' ), $params['show_views'] );
+		pknife_widget_check( $this, 'show_votes', __( 'Show the votes', 'pocket-knife' ), $params['show_votes'] );
 	}
 }
 add_action( 'widgets_init', fn() => register_widget( 'Pknife_Posts_Widget' ) );

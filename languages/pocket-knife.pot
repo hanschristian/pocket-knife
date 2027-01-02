@@ -1,15 +1,15 @@
-# Copyright (C) 2026 hanschristian
+# Copyright (C) 2027 hanschristian
 # This file is distributed under the GPL-3.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Pocket Knife 0.8.3\n"
+"Project-Id-Version: Pocket Knife 0.10.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/pocket-knife\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-30T05:43:15+00:00\n"
+"POT-Creation-Date: 2027-01-02T05:27:57+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: pocket-knife\n"
@@ -21,7 +21,7 @@ msgstr ""
 
 #. Description of the plugin
 #: pocket-knife.php
-msgid "The functions a blog needs in a single, light plugin: custom taxonomies, view counter, share buttons, related posts, table of contents, galleries, widgets, maintenance page and more. Switch on only what you use."
+msgid "The functions a blog needs in a single, light plugin: custom taxonomies, view counter, votes, share buttons, related posts, table of contents, galleries, widgets, cookie notice and more. Switch on only what you use."
 msgstr ""
 
 #. Author of the plugin
@@ -43,17 +43,15 @@ msgid "Tiles"
 msgstr ""
 
 #: modules/categories-widget.php:39
+#: modules/more-widgets.php:27
 #: modules/shortcode-list.php:105
 msgid "Name"
 msgstr ""
 
 #: modules/categories-widget.php:40
-#: modules/posts-widget.php:197
-#: modules/settings.php:158
-#: modules/shortcode-list.php:101
-#: modules/shortcode-list.php:102
-#: modules/shortcode-list.php:103
-#: modules/shortcode-list.php:104
+#: modules/more-widgets.php:20
+#: modules/posts-widget.php:209
+#: modules/settings.php:236
 msgid "Number of posts"
 msgstr ""
 
@@ -66,7 +64,7 @@ msgid "Sections"
 msgstr ""
 
 #: modules/categories-widget.php:59
-#: modules/settings.php:228
+#: modules/settings.php:330
 msgid "Featured categories"
 msgstr ""
 
@@ -79,11 +77,14 @@ msgid "posts"
 msgstr ""
 
 #: modules/categories-widget.php:114
-#: modules/posts-widget.php:192
-#: modules/settings.php:147
-#: modules/settings.php:157
-#: modules/settings.php:168
-#: modules/settings.php:240
+#: modules/comments-widget.php:115
+#: modules/more-widgets.php:312
+#: modules/posts-widget.php:201
+#: modules/settings.php:204
+#: modules/settings.php:218
+#: modules/settings.php:235
+#: modules/settings.php:247
+#: modules/settings.php:368
 #: modules/shortcode-list.php:46
 #: modules/shortcode-list.php:54
 #: modules/shortcode-list.php:56
@@ -93,7 +94,7 @@ msgid "Title"
 msgstr ""
 
 #: modules/categories-widget.php:115
-#: modules/posts-widget.php:199
+#: modules/posts-widget.php:211
 #: modules/shortcode-list.php:50
 msgid "Design"
 msgstr ""
@@ -124,6 +125,7 @@ msgid "Maximum number of categories (0: all)"
 msgstr ""
 
 #: modules/categories-widget.php:120
+#: modules/more-widgets.php:60
 msgid "Show the number of posts"
 msgstr ""
 
@@ -132,11 +134,11 @@ msgstr ""
 msgid "Category image"
 msgstr ""
 
-#: modules/coming-soon-page.php:71
+#: modules/coming-soon-page.php:92
 msgid "Back on:"
 msgstr ""
 
-#: modules/coming-soon-page.php:71
+#: modules/coming-soon-page.php:92
 msgid "Opening on:"
 msgstr ""
 
@@ -150,6 +152,231 @@ msgstr ""
 
 #: modules/coming-soon.php:37
 msgid "Change it in the settings"
+msgstr ""
+
+#. translators: %s: number of votes.
+#: modules/comments-widget.php:52
+#: modules/posts-widget.php:166
+#, php-format
+msgid "%s vote"
+msgid_plural "%s votes"
+msgstr[0] ""
+msgstr[1] ""
+
+#: modules/comments-widget.php:75
+#: modules/comments-widget.php:82
+#: modules/settings.php:322
+#: modules/shortcode-list.php:104
+msgid "Most voted comments"
+msgstr ""
+
+#: modules/comments-widget.php:85
+msgid "The comments your readers liked most."
+msgstr ""
+
+#: modules/comments-widget.php:117
+msgid "The votes on comments are switched off, so this widget is not shown."
+msgstr ""
+
+#: modules/comments-widget.php:119
+#: modules/more-widgets.php:81
+#: modules/shortcode-list.php:86
+#: modules/shortcode-list.php:104
+msgid "Number of comments"
+msgstr ""
+
+#: modules/comments-widget.php:120
+#: modules/more-widgets.php:81
+msgid "Words of each comment"
+msgstr ""
+
+#: modules/comments-widget.php:121
+msgid "Show the title of the entry"
+msgstr ""
+
+#: modules/comments-widget.php:122
+#: modules/posts-widget.php:215
+msgid "Show the votes"
+msgstr ""
+
+#. translators: %s: address of another site, such as youtube.com.
+#: modules/consent.php:89
+#, php-format
+msgid "This content is from %s, which may use cookies."
+msgstr ""
+
+#. translators: %s: address of another site, such as youtube.com.
+#: modules/consent.php:91
+#, php-format
+msgid "See it on %s"
+msgstr ""
+
+#: modules/consent.php:93
+msgid "Accept the cookies and load it here"
+msgstr ""
+
+#: modules/consent.php:93
+msgid "Accept and see it here"
+msgstr ""
+
+#: modules/consent.php:153
+msgid "Accept or reject the cookies of other companies"
+msgstr ""
+
+#: modules/consent.php:167
+msgid "Cookies"
+msgstr ""
+
+#: modules/consent.php:169
+msgid "Only the cookies this site needs"
+msgstr ""
+
+#: modules/consent.php:169
+msgid "Reject"
+msgstr ""
+
+#: modules/consent.php:170
+msgid "Also the content and cookies of other companies"
+msgstr ""
+
+#: modules/consent.php:170
+msgid "Accept"
+msgstr ""
+
+#. translators: %s: title of an entry.
+#: modules/duplicate.php:73
+#, php-format
+msgid "Create a draft with a copy of “%s”"
+msgstr ""
+
+#: modules/duplicate.php:74
+msgid "Duplicate"
+msgstr ""
+
+#: modules/duplicate.php:87
+#: modules/post-views.php:356
+#: modules/thumbnails.php:108
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: modules/editor-buttons.php:15
+msgid "Tables"
+msgstr ""
+
+#: modules/editor-buttons.php:16
+msgid "Font"
+msgstr ""
+
+#: modules/editor-buttons.php:17
+msgid "Font size"
+msgstr ""
+
+#: modules/editor-buttons.php:18
+msgid "Background color of the text"
+msgstr ""
+
+#: modules/editor-buttons.php:19
+msgid "Underline"
+msgstr ""
+
+#: modules/editor-buttons.php:20
+msgid "Justify"
+msgstr ""
+
+#: modules/editor-buttons.php:21
+msgid "Superscript"
+msgstr ""
+
+#: modules/editor-buttons.php:22
+msgid "Subscript"
+msgstr ""
+
+#: modules/editor-buttons.php:23
+msgid "Find and replace"
+msgstr ""
+
+#: modules/editor-buttons.php:24
+msgid "Anchors, to link to a point of the page"
+msgstr ""
+
+#: modules/editor-buttons.php:25
+msgid "Space that does not break the line"
+msgstr ""
+
+#: modules/editor-buttons.php:26
+msgid "Date and time"
+msgstr ""
+
+#: modules/editor-buttons.php:27
+msgid "Show the blocks"
+msgstr ""
+
+#: modules/editor-buttons.php:28
+msgid "Source code"
+msgstr ""
+
+#: modules/entries.php:17
+msgid "Small image and title"
+msgstr ""
+
+#: modules/entries.php:18
+msgid "Image on one side, title and summary"
+msgstr ""
+
+#: modules/entries.php:19
+msgid "Large image, title, summary, date and comments"
+msgstr ""
+
+#: modules/entries.php:20
+msgid "Cards in a grid"
+msgstr ""
+
+#: modules/entries.php:21
+msgid "Images in a grid, with the title over them"
+msgstr ""
+
+#: modules/entries.php:22
+msgid "Magazine: the first one large, the rest small"
+msgstr ""
+
+#: modules/entries.php:23
+msgid "Simple list of titles"
+msgstr ""
+
+#: modules/entries.php:24
+msgid "Titles and dates, without images"
+msgstr ""
+
+#: modules/entries.php:25
+msgid "Numbered titles"
+msgstr ""
+
+#: modules/entries.php:26
+msgid "Timeline"
+msgstr ""
+
+#. translators: %s: name of a file.
+#: modules/entries.php:50
+#, php-format
+msgid "From your theme: %s"
+msgstr ""
+
+#: modules/entries.php:77
+msgid "Untitled"
+msgstr ""
+
+#: modules/entries.php:101
+msgid "No entries found."
+msgstr ""
+
+#: modules/feeds.php:18
+msgid "Write the address of the feed."
+msgstr ""
+
+#. translators: %s: error message.
+#: modules/feeds.php:40
+#, php-format
+msgid "The feed cannot be read (only you see this notice): %s"
 msgstr ""
 
 #: modules/galleries.php:16
@@ -167,7 +394,7 @@ msgid "%1$d of %2$d"
 msgstr ""
 
 #: modules/galleries.php:84
-#: modules/shortcodes.php:222
+#: modules/slider.php:61
 msgid "Image gallery"
 msgstr ""
 
@@ -176,9 +403,10 @@ msgid "Normal"
 msgstr ""
 
 #: modules/galleries.php:106
-#: modules/shortcode-list.php:34
-#: modules/shortcode-list.php:73
-#: modules/shortcode-list.php:85
+#: modules/shortcode-list.php:37
+#: modules/shortcode-list.php:58
+#: modules/shortcode-list.php:75
+#: modules/shortcode-list.php:87
 msgid "Type"
 msgstr ""
 
@@ -187,79 +415,317 @@ msgid "Enlarged image"
 msgstr ""
 
 #: modules/lightbox.php:71
-#: modules/shortcode-list.php:210
+#: modules/shortcode-list.php:307
 msgid "Close"
 msgstr ""
 
 #: modules/lightbox.php:72
+#: modules/slider.php:86
 msgid "Previous image"
 msgstr ""
 
 #: modules/lightbox.php:73
+#: modules/slider.php:86
 msgid "Next image"
 msgstr ""
 
-#: modules/post-views.php:337
-#: modules/post-views.php:394
-#: modules/settings.php:393
+#: modules/more-widgets.php:23
+msgid "Your photo, a few lines and a link."
+msgstr ""
+
+#: modules/more-widgets.php:25
+#: modules/settings.php:371
+msgid "Image"
+msgstr ""
+
+#: modules/more-widgets.php:26
+msgid "Round image"
+msgstr ""
+
+#: modules/more-widgets.php:28
+#: modules/settings.php:353
+#: modules/shortcode-list.php:68
+#: modules/shortcode-list.php:69
+msgid "Text"
+msgstr ""
+
+#: modules/more-widgets.php:29
+msgid "Address of the link"
+msgstr ""
+
+#: modules/more-widgets.php:30
+msgid "Text of the link"
+msgstr ""
+
+#: modules/more-widgets.php:35
+msgid "Who writes on the site, with their picture and number of posts."
+msgstr ""
+
+#: modules/more-widgets.php:36
+#: modules/shortcode-list.php:88
+msgid "Number of authors"
+msgstr ""
+
+#: modules/more-widgets.php:36
+msgid "Show the latest post of each one"
+msgstr ""
+
+#: modules/more-widgets.php:40
+msgid "What you published on a day like today in other years. It is hidden on the days without posts."
+msgstr ""
+
+#: modules/more-widgets.php:41
+#: modules/more-widgets.php:46
+msgid "Show the images"
+msgstr ""
+
+#: modules/more-widgets.php:45
+msgid "Three lists in the space of one."
+msgstr ""
+
+#: modules/more-widgets.php:50
+msgid "The images of your posts in a grid. Each one leads to its post."
+msgstr ""
+
+#: modules/more-widgets.php:52
+msgid "Number of images"
+msgstr ""
+
+#: modules/more-widgets.php:53
+msgid "Columns"
+msgstr ""
+
+#: modules/more-widgets.php:54
+#: modules/posts-widget.php:202
+msgid "Which posts"
+msgstr ""
+
+#: modules/more-widgets.php:54
+#: modules/more-widgets.php:165
+#: modules/posts-widget.php:20
+msgid "Latest"
+msgstr ""
+
+#: modules/more-widgets.php:54
+#: modules/posts-widget.php:22
+#: modules/shortcode-list.php:59
+msgid "Random"
+msgstr ""
+
+#: modules/more-widgets.php:59
+msgid "The years of the site. Each one opens to show its months."
+msgstr ""
+
+#: modules/more-widgets.php:64
+msgid "Posts, comments, views and years online."
+msgstr ""
+
+#: modules/more-widgets.php:66
+#: modules/more-widgets.php:214
+msgid "Posts"
+msgstr ""
+
+#: modules/more-widgets.php:67
+#: modules/more-widgets.php:215
+#: modules/shortcode-list.php:59
+msgid "Comments"
+msgstr ""
+
+#: modules/more-widgets.php:68
+msgid "Views (it needs the view counter)"
+msgstr ""
+
+#: modules/more-widgets.php:69
+#: modules/more-widgets.php:217
+#: modules/widget-names.php:17
+msgid "Authors"
+msgstr ""
+
+#: modules/more-widgets.php:70
+#: modules/more-widgets.php:218
+msgid "Years online"
+msgstr ""
+
+#: modules/more-widgets.php:75
+msgid "The days left until a date or, once it has passed, the days since then."
+msgstr ""
+
+#: modules/more-widgets.php:76
+#: modules/shortcode-list.php:59
+#: modules/shortcode-list.php:79
+msgid "Date"
+msgstr ""
+
+#: modules/more-widgets.php:76
+msgid "What happens that day"
+msgstr ""
+
+#: modules/more-widgets.php:80
+msgid "What your readers have just said, with their picture."
+msgstr ""
+
+#: modules/more-widgets.php:85
+msgid "The names that appear most in the comments, without counting those who write on the site."
+msgstr ""
+
+#: modules/more-widgets.php:86
+msgid "Number of readers"
+msgstr ""
+
+#: modules/more-widgets.php:86
+msgid "Only the last months (0: always)"
+msgstr ""
+
+#: modules/more-widgets.php:86
+msgid "Show the number of comments"
+msgstr ""
+
+#: modules/more-widgets.php:90
+msgid "One of the phrases of your list, which is in “Random phrases”."
+msgstr ""
+
+#: modules/more-widgets.php:95
+#: modules/shortcode-list.php:60
+msgid "The latest headlines of a feed (RSS)."
+msgstr ""
+
+#: modules/more-widgets.php:96
+#: modules/shortcode-list.php:60
+msgid "Address of the feed"
+msgstr ""
+
+#: modules/more-widgets.php:96
+#: modules/shortcode-list.php:60
+msgid "Number of headlines"
+msgstr ""
+
+#: modules/more-widgets.php:96
+#: modules/posts-widget.php:213
+msgid "Show the date"
+msgstr ""
+
+#: modules/more-widgets.php:100
+msgid "The list of sites you like, as blogs have always had."
+msgstr ""
+
+#: modules/more-widgets.php:101
+msgid "One per line: name | address"
+msgstr ""
+
+#. translators: %s: number of posts.
+#: modules/more-widgets.php:139
+#, php-format
+msgid "%s post"
+msgid_plural "%s posts"
+msgstr[0] ""
+msgstr[1] ""
+
+#: modules/more-widgets.php:164
+#: modules/posts-widget.php:89
+msgid "Most viewed"
+msgstr ""
+
+#: modules/more-widgets.php:166
+#: modules/posts-widget.php:21
+msgid "Most commented"
+msgstr ""
+
+#: modules/more-widgets.php:173
+msgid "Lists of posts"
+msgstr ""
+
+#: modules/more-widgets.php:216
+#: modules/post-views.php:330
+#: modules/post-views.php:387
+#: modules/settings.php:546
 #: modules/shortcode-list.php:59
 msgid "Views"
 msgstr ""
 
-#: modules/post-views.php:363
-msgid "You are not allowed to do this."
+#: modules/more-widgets.php:235
+msgid "Today"
 msgstr ""
 
-#: modules/post-views.php:385
+#. translators: %s: number of days.
+#: modules/more-widgets.php:238
+#, php-format
+msgid "%s day left"
+msgid_plural "%s days left"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of days.
+#: modules/more-widgets.php:238
+#, php-format
+msgid "%s day since then"
+msgid_plural "%s days since then"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of comments.
+#: modules/more-widgets.php:271
+#, php-format
+msgid "%s comment"
+msgid_plural "%s comments"
+msgstr[0] ""
+msgstr[1] ""
+
+#: modules/post-views.php:378
 msgid "Counted by this plugin"
 msgstr ""
 
-#: modules/post-views.php:387
+#: modules/post-views.php:380
 msgid "Independent Analytics (only what Post Views Counter did not have)"
 msgstr ""
 
-#: modules/post-views.php:388
+#: modules/post-views.php:381
 msgid "Old counter (custom field “views”)"
 msgstr ""
 
-#: modules/post-views.php:388
+#: modules/post-views.php:381
 msgid "Old counter (custom field “views”): not added"
 msgstr ""
 
-#: modules/post-views.php:389
+#: modules/post-views.php:382
 msgid "Total shown"
 msgstr ""
 
-#: modules/post-views.php:396
+#: modules/post-views.php:389
 msgid "History imported and totals recalculated."
 msgstr ""
 
-#: modules/post-views.php:398
+#: modules/post-views.php:391
 msgid "The history could not be imported. The previous figures have not changed."
 msgstr ""
 
-#: modules/post-views.php:401
+#: modules/post-views.php:394
 msgid "Source"
 msgstr ""
 
-#: modules/post-views.php:413
+#: modules/post-views.php:406
 msgid "Import the history of other counters"
 msgstr ""
 
-#: modules/post-views.php:414
+#: modules/post-views.php:407
 msgid "The views of Post Views Counter and Independent Analytics are imported. If you used both, they counted the same visits, so they are not added up: the higher figure of each entry and month is kept."
 msgstr ""
 
-#: modules/post-views.php:418
+#: modules/post-views.php:411
 msgid "Add the views of an old counter saved in the custom field “views”"
 msgstr ""
 
-#: modules/post-views.php:419
+#: modules/post-views.php:412
 msgid "Delete the views counted by this plugin and start counting from now on (useful when moving the site)"
 msgstr ""
 
-#: modules/post-views.php:420
+#: modules/post-views.php:413
 msgid "Import and recalculate"
+msgstr ""
+
+#: modules/post-votes.php:56
+#: modules/settings.php:95
+#: modules/shortcode-list.php:59
+msgid "Votes"
 msgstr ""
 
 #: modules/posts-widget.php:16
@@ -275,78 +741,61 @@ msgid "Most viewed of this month and the previous one"
 msgstr ""
 
 #: modules/posts-widget.php:19
-msgid "Latest"
-msgstr ""
-
-#: modules/posts-widget.php:20
-msgid "Most commented"
-msgstr ""
-
-#: modules/posts-widget.php:21
-#: modules/shortcode-list.php:59
-msgid "Random"
-msgstr ""
-
-#: modules/posts-widget.php:32
-msgid "List with small image"
+msgid "Most voted"
 msgstr ""
 
 #: modules/posts-widget.php:33
-msgid "Numbered list with small image"
+msgid "List with small image"
 msgstr ""
 
 #: modules/posts-widget.php:34
+msgid "Numbered list with small image"
+msgstr ""
+
+#: modules/posts-widget.php:35
 msgid "Large image"
 msgstr ""
 
-#: modules/posts-widget.php:87
-msgid "Most viewed"
-msgstr ""
-
-#: modules/posts-widget.php:94
-#: modules/settings.php:221
+#: modules/posts-widget.php:96
+#: modules/settings.php:314
 msgid "Posts with image"
 msgstr ""
 
-#: modules/posts-widget.php:97
-msgid "The most viewed, the latest or the most commented posts."
+#: modules/posts-widget.php:99
+msgid "The most viewed, the most voted, the latest or the most commented posts."
 msgstr ""
 
 #. translators: %s: number of views.
-#: modules/posts-widget.php:158
+#: modules/posts-widget.php:162
 #, php-format
 msgid "%s view"
 msgid_plural "%s views"
 msgstr[0] ""
 msgstr[1] ""
 
-#: modules/posts-widget.php:191
-#: modules/shortcode-list.php:73
-#: modules/shortcode-list.php:85
+#: modules/posts-widget.php:200
+#: modules/shortcode-list.php:75
+#: modules/shortcode-list.php:87
 msgid "All"
 msgstr ""
 
-#: modules/posts-widget.php:193
-msgid "Which posts"
-msgstr ""
-
-#: modules/posts-widget.php:195
+#: modules/posts-widget.php:204
 msgid "The view counter is switched off: the latest posts will be shown instead of the most viewed."
 msgstr ""
 
-#: modules/posts-widget.php:198
+#: modules/posts-widget.php:207
+msgid "The votes on entries are switched off: the latest posts will be shown instead of the most voted."
+msgstr ""
+
+#: modules/posts-widget.php:210
 msgid "Category"
 msgstr ""
 
-#: modules/posts-widget.php:200
+#: modules/posts-widget.php:212
 msgid "Show the category"
 msgstr ""
 
-#: modules/posts-widget.php:201
-msgid "Show the date"
-msgstr ""
-
-#: modules/posts-widget.php:202
+#: modules/posts-widget.php:214
 msgid "Show the views"
 msgstr ""
 
@@ -359,518 +808,658 @@ msgstr[0] ""
 msgstr[1] ""
 
 #: modules/related.php:71
-#: modules/settings.php:154
+#: modules/settings.php:232
 msgid "Related posts"
 msgstr ""
 
-#: modules/settings.php:50
+#: modules/settings.php:93
 msgid "Tags"
 msgstr ""
 
-#: modules/settings.php:50
+#: modules/settings.php:93
 msgid "Categories"
 msgstr ""
 
-#: modules/settings.php:51
+#: modules/settings.php:94
 msgid "Go to the widgets"
 msgstr ""
 
-#: modules/settings.php:52
+#: modules/settings.php:95
+msgid "In favor and against"
+msgstr ""
+
+#: modules/settings.php:95
+msgid "Only in favor"
+msgstr ""
+
+#: modules/settings.php:96
 msgid "Writing"
 msgstr ""
 
-#: modules/settings.php:53
+#: modules/settings.php:97
 msgid "Entries"
 msgstr ""
 
-#: modules/settings.php:54
+#: modules/settings.php:98
 #: modules/shortcode-list.php:58
-#: modules/shortcode-list.php:85
+#: modules/shortcode-list.php:87
 msgid "Images"
 msgstr ""
 
-#: modules/settings.php:55
+#: modules/settings.php:99
 msgid "Site"
 msgstr ""
 
-#: modules/settings.php:59
+#: modules/settings.php:109
 msgid "Classic editor"
 msgstr ""
 
-#: modules/settings.php:60
+#: modules/settings.php:110
 msgid "Uses the classic editor instead of the block editor."
 msgstr ""
 
-#: modules/settings.php:62
+#: modules/settings.php:112
+#: modules/settings.php:134
+#: modules/settings.php:216
 #: modules/taxonomies-field.php:161
 msgid "Use it in"
 msgstr ""
 
-#: modules/settings.php:63
+#: modules/settings.php:113
 msgid "Also use the classic widgets screen"
 msgstr ""
 
-#: modules/settings.php:64
+#: modules/settings.php:114
 msgid "Do not load the block editor styles on the site"
 msgstr ""
 
-#: modules/settings.php:64
+#: modules/settings.php:114
 msgid "Leave it unchecked if any of your pages is made with blocks."
 msgstr ""
 
-#: modules/settings.php:69
-msgid "Custom taxonomies"
+#: modules/settings.php:120
+msgid "More buttons in the classic editor"
 msgstr ""
 
-#: modules/settings.php:70
-msgid "Your own ways to classify the entries, besides categories and tags: brands, places, people… If you switch it off, their pages disappear from the site, but the data is kept."
-msgstr ""
-
-#: modules/settings.php:72
-msgid "Taxonomies"
-msgstr ""
-
-#: modules/settings.php:77
-msgid "Video thumbnails"
-msgstr ""
-
-#: modules/settings.php:78
-msgid "Sets the image of the video as the featured image of the posts that have none. The image is requested from the video service and saved in your media library."
-msgstr ""
-
-#: modules/settings.php:80
-msgid "Do it automatically when publishing"
-msgstr ""
-
-#: modules/settings.php:80
-msgid "You can also do it by hand: select the posts in the list and choose “Set video image” in the bulk actions."
-msgstr ""
-
-#: modules/settings.php:81
-msgid "Services"
-msgstr ""
-
-#: modules/settings.php:86
-msgid "Video player"
-msgstr ""
-
-#: modules/settings.php:87
-msgid "Puts videos in the entries with [pknife_video url=\"…\"]. It uses the player of the browser, so it loads no JavaScript."
-msgstr ""
-
-#: modules/settings.php:89
-msgid "Before pressing play, load"
-msgstr ""
-
-#: modules/settings.php:89
-msgid "Nothing"
-msgstr ""
-
-#: modules/settings.php:89
-msgid "Only the length and the first image"
-msgstr ""
-
-#: modules/settings.php:89
-msgid "Whatever the browser decides"
-msgstr ""
-
-#: modules/settings.php:90
-msgid "Show the download option in the browsers that have it"
-msgstr ""
-
-#: modules/settings.php:95
-msgid "Insert shortcodes"
-msgstr ""
-
-#: modules/settings.php:96
-msgid "A button in the classic editor to insert the shortcodes of this plugin, and a page with all of them and their description."
-msgstr ""
-
-#: modules/settings.php:98
-msgid "See the shortcodes"
-msgstr ""
-
-#: modules/settings.php:102
-msgid "Design shortcodes"
-msgstr ""
-
-#: modules/settings.php:103
-msgid "Pieces to compose the entries. If you switch one off, its content is still shown, but without the design."
-msgstr ""
-
-#: modules/settings.php:107
-msgid "Available"
-msgstr ""
-
-#: modules/settings.php:109
-msgid "Columns: [pknife_row] and [pknife_column]"
-msgstr ""
-
-#: modules/settings.php:110
-msgid "Box with a title: [pknife_box]"
-msgstr ""
-
-#: modules/settings.php:111
-msgid "Quote: [pknife_quote]"
-msgstr ""
-
-#: modules/settings.php:112
-msgid "Collapsible texts: [pknife_accordion] and [pknife_spoiler]"
-msgstr ""
-
-#: modules/settings.php:113
-msgid "Image slider: [pknife_slider]"
-msgstr ""
-
-#: modules/settings.php:114
-msgid "List of entries: [pknife_posts]"
-msgstr ""
-
-#: modules/settings.php:115
-msgid "Headlines from another site: [pknife_feed]"
+#: modules/settings.php:121
+msgid "Tables, fonts, find and replace and more, in a third row of the classic editor."
 msgstr ""
 
 #: modules/settings.php:123
-msgid "Site data"
-msgstr ""
-
-#: modules/settings.php:124
-msgid "Shortcodes that write up-to-date data in any text: name of the site, last update, number of entries, comments or terms, lists of posts and more. “Insert shortcodes” shows them all."
-msgstr ""
-
-#: modules/settings.php:126
-msgid "Separate the thousands"
-msgstr ""
-
-#: modules/settings.php:132
-msgid "View counter"
-msgstr ""
-
-#: modules/settings.php:133
-msgid "Counts the views without third-party cookies or personal data."
-msgstr ""
-
-#: modules/settings.php:135
-msgid "Count in"
-msgstr ""
-
-#: modules/settings.php:136
-msgid "Hours until the same person is counted again"
-msgstr ""
-
-#: modules/settings.php:137
-msgid "Do not count the views of those who write on the site"
-msgstr ""
-
-#: modules/settings.php:138
-msgid "Show the “Views” column in the lists of entries"
-msgstr ""
-
-#: modules/settings.php:140
-msgid "See and import views"
-msgstr ""
-
-#: modules/settings.php:144
-msgid "Share buttons"
-msgstr ""
-
-#: modules/settings.php:145
-msgid "Links to share each post, without code from the social networks."
-msgstr ""
-
-#: modules/settings.php:147
-msgid "Share"
-msgstr ""
-
-#: modules/settings.php:148
+#: modules/settings.php:205
 msgid "Buttons"
 msgstr ""
 
-#: modules/settings.php:148
-msgid "Email"
+#: modules/settings.php:124
+msgid "Choose the type of numbers and bullets of the lists"
 msgstr ""
 
-#: modules/settings.php:149
-msgid "Position"
+#: modules/settings.php:125
+msgid "Always show all the rows of buttons"
 msgstr ""
 
-#: modules/settings.php:149
-msgid "At the end of the post"
+#: modules/settings.php:131
+msgid "Duplicate entries"
 msgstr ""
 
-#: modules/settings.php:149
-msgid "At the beginning of the post"
+#: modules/settings.php:132
+msgid "A “Duplicate” link in the lists of entries and pages. The copy is a draft with the same content, image, categories and custom fields."
 msgstr ""
 
-#: modules/settings.php:149
-msgid "At the beginning and at the end"
+#: modules/settings.php:135
+msgid "Text added to the title"
 msgstr ""
 
-#: modules/settings.php:155
-msgid "Similar posts at the end of each post."
+#: modules/settings.php:135
+msgid "(copy)"
 msgstr ""
 
-#: modules/settings.php:157
-msgid "You may also like"
+#: modules/settings.php:141
+msgid "Random phrases"
+msgstr ""
+
+#: modules/settings.php:142
+msgid "Shows one of your phrases at random with the shortcode [pocket_random_phrase], or in a template of the theme with the function pknife_random_phrase()."
+msgstr ""
+
+#: modules/settings.php:144
+msgid "Phrases, one per line"
+msgstr ""
+
+#: modules/settings.php:144
+msgid "They can have links and simple HTML. They are put in alphabetical order when you save. If your site uses a page cache, the phrase changes when the page is renewed."
+msgstr ""
+
+#: modules/settings.php:150
+msgid "Custom taxonomies"
+msgstr ""
+
+#: modules/settings.php:151
+msgid "Your own ways to classify the entries, besides categories and tags: brands, places, people… If you switch it off, their pages disappear from the site, but the data is kept."
+msgstr ""
+
+#: modules/settings.php:153
+msgid "Taxonomies"
 msgstr ""
 
 #: modules/settings.php:159
+msgid "Video thumbnails"
+msgstr ""
+
+#: modules/settings.php:160
+msgid "Sets the image of the video as the featured image of the posts that have none. The image is requested from the video service and saved in your media library."
+msgstr ""
+
+#: modules/settings.php:162
+msgid "Do it automatically when publishing"
+msgstr ""
+
+#: modules/settings.php:162
+msgid "You can also do it by hand: select the posts in the list and choose “Set video image” in the bulk actions."
+msgstr ""
+
+#: modules/settings.php:163
+msgid "Services"
+msgstr ""
+
+#: modules/settings.php:169
+msgid "Video player"
+msgstr ""
+
+#: modules/settings.php:170
+msgid "Puts videos in the entries with [pocket_video url=\"…\"]: your own files, or the address of a video in another site, such as YouTube, Vimeo, TikTok, Instagram, Facebook, TMZ, Twitch or Dailymotion. It also works with any page that offers its video to other sites."
+msgstr ""
+
+#: modules/settings.php:172
+msgid "Before pressing play, load"
+msgstr ""
+
+#: modules/settings.php:172
+msgid "Nothing"
+msgstr ""
+
+#: modules/settings.php:172
+msgid "Only the length and the first image"
+msgstr ""
+
+#: modules/settings.php:172
+msgid "Whatever the browser decides"
+msgstr ""
+
+#: modules/settings.php:173
+msgid "Show the download option in the browsers that have it"
+msgstr ""
+
+#: modules/settings.php:179
+#: modules/settings.php:547
+msgid "Shortcodes"
+msgstr ""
+
+#: modules/settings.php:180
+msgid "Columns, boxes, sliders, lists of entries, headlines, data of the site and more, with a button in the classic editor to insert them. If you switch it off, the ones you have already used show only their text."
+msgstr ""
+
+#: modules/settings.php:182
+#: modules/settings.php:547
+msgid "See the shortcodes"
+msgstr ""
+
+#: modules/settings.php:188
+msgid "View counter"
+msgstr ""
+
+#: modules/settings.php:189
+msgid "Counts the views without third-party cookies or personal data."
+msgstr ""
+
+#: modules/settings.php:191
+msgid "Count in"
+msgstr ""
+
+#: modules/settings.php:192
+msgid "Hours until the same person is counted again"
+msgstr ""
+
+#: modules/settings.php:193
+msgid "Do not count the views of those who write on the site"
+msgstr ""
+
+#: modules/settings.php:194
+msgid "Show the “Views” column in the lists of entries"
+msgstr ""
+
+#: modules/settings.php:196
+#: modules/settings.php:546
+msgid "See and import views"
+msgstr ""
+
+#: modules/settings.php:201
+msgid "Share buttons"
+msgstr ""
+
+#: modules/settings.php:202
+msgid "Links to share each post, without code from the social networks."
+msgstr ""
+
+#: modules/settings.php:204
+msgid "Share"
+msgstr ""
+
+#: modules/settings.php:205
+msgid "Email"
+msgstr ""
+
+#: modules/settings.php:206
+#: modules/settings.php:217
+msgid "Position"
+msgstr ""
+
+#: modules/settings.php:206
+msgid "At the end of the post"
+msgstr ""
+
+#: modules/settings.php:206
+msgid "At the beginning of the post"
+msgstr ""
+
+#: modules/settings.php:206
+msgid "At the beginning and at the end"
+msgstr ""
+
+#: modules/settings.php:212
+msgid "Votes on entries"
+msgstr ""
+
+#: modules/settings.php:213
+msgid "Readers can vote each entry, once per person, and change or take back their vote. No account is needed."
+msgstr ""
+
+#: modules/settings.php:217
+msgid "At the end of the entry"
+msgstr ""
+
+#: modules/settings.php:217
+msgid "At the beginning of the entry"
+msgstr ""
+
+#: modules/settings.php:217
+msgid "Only where I write the shortcode [pocket_vote]"
+msgstr ""
+
+#: modules/settings.php:218
+msgid "What do you think?"
+msgstr ""
+
+#: modules/settings.php:219
+msgid "Show the “Votes” column in the lists of entries"
+msgstr ""
+
+#: modules/settings.php:225
+msgid "Votes on comments"
+msgstr ""
+
+#: modules/settings.php:226
+msgid "Readers can vote each comment, once per person."
+msgstr ""
+
+#: modules/settings.php:233
+msgid "Similar posts at the end of each post."
+msgstr ""
+
+#: modules/settings.php:235
+msgid "You may also like"
+msgstr ""
+
+#: modules/settings.php:237
 msgid "Find similar posts by"
 msgstr ""
 
-#: modules/settings.php:164
-#: modules/shortcode-list.php:62
+#: modules/settings.php:243
+#: modules/shortcode-list.php:63
 #: modules/toc.php:150
 msgid "Table of contents"
 msgstr ""
 
-#: modules/settings.php:165
-msgid "A list with the headings of the entry. Use it as a widget, with the shortcode [pknife_toc] or automatically in every post."
+#: modules/settings.php:244
+msgid "A list with the headings of the entry. Use it as a widget, with the shortcode [pocket_toc] or automatically in every post."
 msgstr ""
 
-#: modules/settings.php:167
+#: modules/settings.php:246
 msgid "Put it automatically at the beginning of each post"
 msgstr ""
 
-#: modules/settings.php:168
+#: modules/settings.php:247
 #: modules/toc.php:137
 #: modules/toc.php:139
 msgid "Contents"
 msgstr ""
 
-#: modules/settings.php:169
+#: modules/settings.php:248
 #: modules/toc.php:182
 msgid "Heading levels"
 msgstr ""
 
-#: modules/settings.php:170
+#: modules/settings.php:249
 #: modules/toc.php:183
 msgid "Minimum number of headings to show it"
 msgstr ""
 
-#: modules/settings.php:171
+#: modules/settings.php:250
 #: modules/toc.php:184
 msgid "Minimum number of characters in the entry"
 msgstr ""
 
-#: modules/settings.php:171
+#: modules/settings.php:250
 msgid "The widget has its own options."
 msgstr ""
 
-#: modules/settings.php:177
-#: modules/shortcode-list.php:92
+#: modules/settings.php:257
+#: modules/shortcode-list.php:95
 msgid "Reading time"
 msgstr ""
 
-#: modules/settings.php:178
-msgid "Calculates the minutes it takes to read each entry. Use the shortcode [pknife_reading_time], or let a compatible theme show it next to the date."
+#: modules/settings.php:258
+msgid "Calculates the minutes it takes to read each entry. Use the shortcode [pocket_reading_time], or let a compatible theme show it next to the date."
 msgstr ""
 
-#: modules/settings.php:180
+#: modules/settings.php:260
 msgid "Words per minute"
 msgstr ""
 
-#: modules/settings.php:186
+#: modules/settings.php:267
 msgid "Enlarge images"
 msgstr ""
 
-#: modules/settings.php:187
+#: modules/settings.php:268
 msgid "When an image that links to its large version is clicked, it opens over the page."
 msgstr ""
 
-#: modules/settings.php:189
+#: modules/settings.php:270
 msgid "Move to the previous or next image"
 msgstr ""
 
-#: modules/settings.php:190
+#: modules/settings.php:271
 msgid "Show the caption"
 msgstr ""
 
-#: modules/settings.php:195
+#: modules/settings.php:277
 msgid "Special galleries"
 msgstr ""
 
-#: modules/settings.php:196
+#: modules/settings.php:278
 msgid "Two more designs for the galleries: slider and mosaic. Choose them in “Type” when you create the gallery in the classic editor."
 msgstr ""
 
-#: modules/settings.php:198
+#: modules/settings.php:280
 msgid "Height of the mosaic rows, in pixels"
 msgstr ""
 
-#: modules/settings.php:199
+#: modules/settings.php:281
 msgid "Space between the mosaic images, in pixels"
 msgstr ""
 
-#: modules/settings.php:200
+#: modules/settings.php:282
 msgid "Show the captions"
 msgstr ""
 
-#: modules/settings.php:205
+#: modules/settings.php:288
+#: modules/thumbnails.php:161
+#: modules/thumbnails.php:198
+msgid "Regenerate thumbnails"
+msgstr ""
+
+#: modules/settings.php:289
+msgid "Creates again the sizes of the images already uploaded, for example after changing the theme."
+msgstr ""
+
+#: modules/settings.php:291
+#: modules/settings.php:548
+msgid "Regenerate the thumbnails"
+msgstr ""
+
+#: modules/settings.php:296
 msgid "SVG images"
 msgstr ""
 
-#: modules/settings.php:206
+#: modules/settings.php:297
 msgid "Lets you upload SVG images to the media library. Each file is cleaned when it is uploaded, because an SVG can contain dangerous code. If you switch it off, the ones already uploaded are still shown."
 msgstr ""
 
-#: modules/settings.php:208
+#: modules/settings.php:299
 msgid "Who can upload them"
 msgstr ""
 
-#: modules/settings.php:208
-#: modules/settings.php:245
+#: modules/settings.php:299
+#: modules/settings.php:373
 msgid "Only administrators"
 msgstr ""
 
-#: modules/settings.php:208
+#: modules/settings.php:299
 msgid "Administrators and editors"
 msgstr ""
 
-#: modules/settings.php:208
+#: modules/settings.php:299
 msgid "Everyone who can upload files"
 msgstr ""
 
-#: modules/settings.php:214
+#: modules/settings.php:306
 msgid "Widget visibility"
 msgstr ""
 
-#: modules/settings.php:215
+#: modules/settings.php:307
 msgid "Decide on which pages each widget appears, in the “Visibility” section of its form. If you switch it off, every widget appears everywhere."
 msgstr ""
 
-#: modules/settings.php:222
-msgid "A widget with the most viewed, the latest or the most commented posts. The title, the number of posts and the design are chosen in each widget."
+#: modules/settings.php:315
+msgid "A widget with the most viewed, the most voted, the latest or the most commented posts. The title, the number of posts and the design are chosen in each widget."
 msgstr ""
 
-#: modules/settings.php:229
+#: modules/settings.php:323
+msgid "A widget with the comments your readers liked most. It needs “Votes on comments”."
+msgstr ""
+
+#: modules/settings.php:331
 msgid "A widget with the categories and their image. The image is chosen when editing each category, and everything else in each widget."
 msgstr ""
 
-#: modules/settings.php:231
+#: modules/settings.php:333
 msgid "See the categories"
 msgstr ""
 
-#: modules/settings.php:236
+#: modules/settings.php:339
+msgid "More widgets"
+msgstr ""
+
+#: modules/settings.php:340
+msgid "The classics every blog has had. Choose the ones you want to find in the widgets screen."
+msgstr ""
+
+#: modules/settings.php:342
+msgid "Widgets"
+msgstr ""
+
+#: modules/settings.php:350
+msgid "Cookie notice"
+msgstr ""
+
+#: modules/settings.php:351
+msgid "Asks for permission before loading analytics, ads, videos and posts from other sites. Nothing is loaded until the reader accepts."
+msgstr ""
+
+#: modules/settings.php:353
+msgid "This site uses its own cookies to work. With your permission, it also loads content from other companies, which use cookies to measure visits, show ads and play videos. If you reject them, your data is neither sold nor shared."
+msgstr ""
+
+#: modules/settings.php:353
+msgid "A link to your privacy policy is added if you have chosen that page in Settings > Privacy."
+msgstr ""
+
+#: modules/settings.php:354
+msgid "Text of the button to change the choice, at the end of every page"
+msgstr ""
+
+#: modules/settings.php:354
+msgid "Your privacy choices"
+msgstr ""
+
+#: modules/settings.php:355
+msgid "Months until asking again"
+msgstr ""
+
+#: modules/settings.php:356
+msgid "Block also the videos, maps and other frames from any other site"
+msgstr ""
+
+#: modules/settings.php:357
+msgid "Services to block, one per line"
+msgstr ""
+
+#: modules/settings.php:357
+msgid "Any code of these addresses waits for permission, whichever plugin or theme adds it. If you change the list, everyone is asked again."
+msgstr ""
+
+#: modules/settings.php:363
 msgid "Coming soon and maintenance"
 msgstr ""
 
-#: modules/settings.php:237
+#: modules/settings.php:364
 msgid "Shows a notice page instead of the site. When you switch it on, visitors stop seeing the site."
 msgstr ""
 
-#: modules/settings.php:239
+#: modules/settings.php:366
 msgid "Reason"
 msgstr ""
 
-#: modules/settings.php:239
+#: modules/settings.php:366
 msgid "Maintenance: the site will be back soon"
 msgstr ""
 
-#: modules/settings.php:239
+#: modules/settings.php:366
 msgid "Coming soon: the site has not opened yet"
 msgstr ""
 
-#: modules/settings.php:239
+#: modules/settings.php:366
 msgid "In maintenance, search engines keep your pages and come back later. In “Coming soon”, they are asked not to store the notice page."
 msgstr ""
 
-#: modules/settings.php:240
+#: modules/settings.php:367
+msgid "Use the title and the content of a page"
+msgstr ""
+
+#: modules/settings.php:367
+msgid "None: the title and the message below"
+msgstr ""
+
+#: modules/settings.php:367
+msgid "It can be published, private or a draft. Its featured image replaces the logo, unless you choose another image below."
+msgstr ""
+
+#: modules/settings.php:368
 msgid "We will be right back"
 msgstr ""
 
-#: modules/settings.php:241
+#: modules/settings.php:369
 msgid "Message"
 msgstr ""
 
-#: modules/settings.php:241
+#: modules/settings.php:369
 msgid "We are making changes to the site. Please visit us again in a while."
 msgstr ""
 
-#: modules/settings.php:242
+#: modules/settings.php:370
 msgid "Return date"
 msgstr ""
 
-#: modules/settings.php:242
+#: modules/settings.php:370
 msgid "Optional. It is shown under the message, but the site does not come back by itself."
 msgstr ""
 
-#: modules/settings.php:243
-msgid "Image"
-msgstr ""
-
-#: modules/settings.php:243
+#: modules/settings.php:371
 msgid "If you choose none, the logo of the site is used."
 msgstr ""
 
-#: modules/settings.php:244
+#: modules/settings.php:372
 msgid "Background color"
 msgstr ""
 
-#: modules/settings.php:245
+#: modules/settings.php:373
 msgid "Who can still see the site"
 msgstr ""
 
-#: modules/settings.php:245
+#: modules/settings.php:373
 msgid "Everyone who writes on it"
 msgstr ""
 
-#: modules/settings.php:247
+#: modules/settings.php:375
 msgid "See how it looks"
 msgstr ""
 
-#: modules/settings.php:251
+#: modules/settings.php:380
 msgid "Custom code"
 msgstr ""
 
-#: modules/settings.php:252
+#: modules/settings.php:381
 msgid "Adds code to every page, for example to verify the site with a service."
 msgstr ""
 
-#: modules/settings.php:254
+#: modules/settings.php:383
 msgid "In the header"
 msgstr ""
 
-#: modules/settings.php:255
+#: modules/settings.php:384
 msgid "At the end of the page"
 msgstr ""
 
-#: modules/settings.php:392
+#: modules/settings.php:545
 msgid "Functions"
 msgstr ""
 
-#: modules/settings.php:439
+#: modules/settings.php:545
+msgid "Switch the functions on and off, and configure them"
+msgstr ""
+
+#: modules/settings.php:548
+msgid "Thumbnails"
+msgstr ""
+
+#: modules/settings.php:603
 msgid "Settings"
 msgstr ""
 
-#: modules/settings.php:450
-#: modules/settings.php:464
+#: modules/settings.php:614
+#: modules/settings.php:628
 msgid "Choose image"
 msgstr ""
 
-#: modules/settings.php:450
+#: modules/settings.php:614
 msgid "Use this image"
 msgstr ""
 
-#: modules/settings.php:465
+#: modules/settings.php:629
 msgid "Remove image"
 msgstr ""
 
-#: modules/settings.php:520
+#: modules/settings.php:685
 msgid "Switch on only what you need. Changes are applied when you save."
 msgstr ""
 
+#. translators: 1: number of functions switched on, 2: number of functions.
+#: modules/settings.php:691
+#, php-format
+msgid "%1$d of %2$d on"
+msgstr ""
+
 #. translators: %s: name of another plugin.
-#: modules/settings.php:533
+#: modules/settings.php:700
 #, php-format
 msgid "To use this function, first deactivate the plugin “%s”, which does the same."
 msgstr ""
 
-#: modules/settings.php:536
+#: modules/settings.php:703
 msgid "Configure"
 msgstr ""
 
-#: modules/settings.php:558
+#: modules/settings.php:726
 msgid "Save changes"
 msgstr ""
 
@@ -882,45 +1471,45 @@ msgstr ""
 msgid "Share this post"
 msgstr ""
 
-#: modules/shortcode-list.php:23
-#: modules/shortcode-list.php:24
+#: modules/shortcode-list.php:25
+#: modules/shortcode-list.php:27
 msgid "Yes"
 msgstr ""
 
-#: modules/shortcode-list.php:23
-#: modules/shortcode-list.php:24
+#: modules/shortcode-list.php:25
+#: modules/shortcode-list.php:27
 msgid "No"
 msgstr ""
 
-#: modules/shortcode-list.php:33
+#: modules/shortcode-list.php:36
 msgid "Taxonomy"
 msgstr ""
 
-#: modules/shortcode-list.php:35
+#: modules/shortcode-list.php:38
 msgid "Entry ID"
 msgstr ""
 
-#: modules/shortcode-list.php:35
+#: modules/shortcode-list.php:38
 msgid "Leave it empty to use the entry where you put it."
 msgstr ""
 
-#: modules/shortcode-list.php:36
+#: modules/shortcode-list.php:39
 msgid "Date format"
 msgstr ""
 
-#: modules/shortcode-list.php:36
+#: modules/shortcode-list.php:39
 msgid "For example: j F Y, H:i. If you leave it empty, the format of the site is used."
 msgstr ""
 
-#: modules/shortcode-list.php:37
+#: modules/shortcode-list.php:40
 msgid "CSS class"
 msgstr ""
 
-#: modules/shortcode-list.php:37
+#: modules/shortcode-list.php:40
 msgid "Optional, to style it."
 msgstr ""
 
-#: modules/shortcode-list.php:38
+#: modules/shortcode-list.php:41
 msgid "Write your text here"
 msgstr ""
 
@@ -985,7 +1574,7 @@ msgid "A quote with its author and a link."
 msgstr ""
 
 #: modules/shortcode-list.php:55
-#: modules/shortcode-list.php:96
+#: modules/shortcode-list.php:99
 msgid "Author"
 msgstr ""
 
@@ -1026,7 +1615,11 @@ msgid "Image slider"
 msgstr ""
 
 #: modules/shortcode-list.php:58
-msgid "Several images in a strip, one at a time."
+msgid "Your images in a strip, with arrows, with thumbnails, before and after…"
+msgstr ""
+
+#: modules/shortcode-list.php:58
+msgid "“Before and after” needs exactly two images."
 msgstr ""
 
 #: modules/shortcode-list.php:58
@@ -1042,15 +1635,15 @@ msgid "Show the titles"
 msgstr ""
 
 #: modules/shortcode-list.php:59
-msgid "List of entries with image"
+msgid "Show posts"
 msgstr ""
 
 #: modules/shortcode-list.php:59
-msgid "Entries of a category or another taxonomy, with image and summary."
+msgid "The entries you choose, in the order and with the design you prefer: the latest, the most viewed, those of a term of any taxonomy…"
 msgstr ""
 
 #: modules/shortcode-list.php:59
-#: modules/shortcode-list.php:80
+#: modules/shortcode-list.php:82
 msgid "Number of entries"
 msgstr ""
 
@@ -1059,11 +1652,15 @@ msgid "If you leave it empty, the number of the reading settings is used."
 msgstr ""
 
 #: modules/shortcode-list.php:59
-msgid "Term IDs"
+msgid "Content"
 msgstr ""
 
 #: modules/shortcode-list.php:59
-msgid "Separated by commas. Empty for all."
+msgid "Only these terms"
+msgstr ""
+
+#: modules/shortcode-list.php:59
+msgid "Write part of a name and choose it from the list. You can add as many as you want. Empty for all."
 msgstr ""
 
 #: modules/shortcode-list.php:59
@@ -1072,16 +1669,7 @@ msgid "Order by"
 msgstr ""
 
 #: modules/shortcode-list.php:59
-#: modules/shortcode-list.php:77
-msgid "Date"
-msgstr ""
-
-#: modules/shortcode-list.php:59
 msgid "Last change"
-msgstr ""
-
-#: modules/shortcode-list.php:59
-msgid "Comments"
 msgstr ""
 
 #: modules/shortcode-list.php:59
@@ -1097,23 +1685,12 @@ msgid "Template"
 msgstr ""
 
 #: modules/shortcode-list.php:59
-msgid "Optional: a file of the “templates” folder of your theme."
+msgid "You can add your own to your theme: a file templates/name-loop.php."
 msgstr ""
 
 #: modules/shortcode-list.php:60
+#: modules/widget-names.php:27
 msgid "Headlines from another site"
-msgstr ""
-
-#: modules/shortcode-list.php:60
-msgid "The latest headlines of a feed (RSS)."
-msgstr ""
-
-#: modules/shortcode-list.php:60
-msgid "Address of the feed"
-msgstr ""
-
-#: modules/shortcode-list.php:60
-msgid "Number of headlines"
 msgstr ""
 
 #: modules/shortcode-list.php:61
@@ -1121,7 +1698,11 @@ msgid "Video"
 msgstr ""
 
 #: modules/shortcode-list.php:61
-msgid "A video of your media library or another address."
+msgid "A video of your media library, or of YouTube, TikTok, TMZ and many other sites."
+msgstr ""
+
+#: modules/shortcode-list.php:61
+msgid "Choose a file, or paste the address of the page of the video."
 msgstr ""
 
 #: modules/shortcode-list.php:61
@@ -1137,6 +1718,34 @@ msgid "Maximum width, in pixels"
 msgstr ""
 
 #: modules/shortcode-list.php:61
+msgid "Shape"
+msgstr ""
+
+#: modules/shortcode-list.php:61
+msgid "Automatic"
+msgstr ""
+
+#: modules/shortcode-list.php:61
+msgid "Wide (16:9)"
+msgstr ""
+
+#: modules/shortcode-list.php:61
+msgid "Classic (4:3)"
+msgstr ""
+
+#: modules/shortcode-list.php:61
+msgid "Square"
+msgstr ""
+
+#: modules/shortcode-list.php:61
+msgid "Vertical (9:16)"
+msgstr ""
+
+#: modules/shortcode-list.php:61
+msgid "Only for the videos of other sites."
+msgstr ""
+
+#: modules/shortcode-list.php:61
 msgid "Show the controls"
 msgstr ""
 
@@ -1149,255 +1758,243 @@ msgid "Repeat"
 msgstr ""
 
 #: modules/shortcode-list.php:62
+#: modules/widget-names.php:26
+msgid "Random phrase"
+msgstr ""
+
+#: modules/shortcode-list.php:62
+msgid "One of the phrases of your list, which is in the settings."
+msgstr ""
+
+#: modules/shortcode-list.php:63
 msgid "The list of headings of the entry."
 msgstr ""
 
-#: modules/shortcode-list.php:64
+#: modules/shortcode-list.php:65
 msgid "The site"
 msgstr ""
 
-#: modules/shortcode-list.php:65
+#: modules/shortcode-list.php:66
 msgid "Name of the site"
 msgstr ""
 
-#: modules/shortcode-list.php:66
+#: modules/shortcode-list.php:67
 msgid "Description of the site"
 msgstr ""
 
-#: modules/shortcode-list.php:67
+#: modules/shortcode-list.php:68
 msgid "Link to the home page"
 msgstr ""
 
-#: modules/shortcode-list.php:67
 #: modules/shortcode-list.php:68
-msgid "Text"
-msgstr ""
-
-#: modules/shortcode-list.php:67
 msgid "If you leave it empty, the name of the site is used."
 msgstr ""
 
-#: modules/shortcode-list.php:68
+#: modules/shortcode-list.php:69
 msgid "Email address"
 msgstr ""
 
-#: modules/shortcode-list.php:68
+#: modules/shortcode-list.php:69
 msgid "A link to write to you, disguised to make it harder for spam robots to collect."
 msgstr ""
 
-#: modules/shortcode-list.php:68
+#: modules/shortcode-list.php:69
 msgid "Address"
 msgstr ""
 
-#: modules/shortcode-list.php:68
+#: modules/shortcode-list.php:69
 msgid "If you leave it empty, the address is shown."
 msgstr ""
 
-#: modules/shortcode-list.php:69
+#: modules/shortcode-list.php:70
+msgid "Button to change the cookie choice"
+msgstr ""
+
+#: modules/shortcode-list.php:70
+msgid "It is already at the end of every page. Use it, for example, in your privacy policy."
+msgstr ""
+
+#: modules/shortcode-list.php:71
 msgid "Search box"
 msgstr ""
 
-#: modules/shortcode-list.php:70
+#: modules/shortcode-list.php:72
 msgid "Menu"
 msgstr ""
 
-#: modules/shortcode-list.php:70
+#: modules/shortcode-list.php:72
 msgid "One of the menus of the site."
 msgstr ""
 
 #: modules/shortcode-list.php:72
-msgid "Dates"
-msgstr ""
-
-#: modules/shortcode-list.php:73
-msgid "Last update of the site"
-msgstr ""
-
-#: modules/shortcode-list.php:73
-msgid "The date of the last change in any entry or page."
-msgstr ""
-
-#: modules/shortcode-list.php:73
-msgid "Count also drafts and private entries"
+#: modules/shortcode-list.php:194
+#: modules/shortcode-list.php:253
+msgid "Choose"
 msgstr ""
 
 #: modules/shortcode-list.php:74
-msgid "Today’s date"
+msgid "Dates"
 msgstr ""
 
 #: modules/shortcode-list.php:75
-msgid "Current year"
+msgid "Last update of the site"
 msgstr ""
 
 #: modules/shortcode-list.php:75
-msgid "For example, for the copyright notice."
+msgid "The date of the last change in any entry or page."
+msgstr ""
+
+#: modules/shortcode-list.php:75
+msgid "Count also drafts and private entries"
 msgstr ""
 
 #: modules/shortcode-list.php:76
+msgid "Today’s date"
+msgstr ""
+
+#: modules/shortcode-list.php:77
+msgid "Current year"
+msgstr ""
+
+#: modules/shortcode-list.php:77
+msgid "For example, for the copyright notice."
+msgstr ""
+
+#: modules/shortcode-list.php:78
 msgid "Date of the first post"
 msgstr ""
 
-#: modules/shortcode-list.php:77
+#: modules/shortcode-list.php:79
 msgid "Years since a date"
 msgstr ""
 
-#: modules/shortcode-list.php:77
+#: modules/shortcode-list.php:79
 msgid "For example, the years your site has been online."
 msgstr ""
 
-#: modules/shortcode-list.php:77
+#: modules/shortcode-list.php:79
 msgid "If you leave it empty, the date of the first post is used."
 msgstr ""
 
-#: modules/shortcode-list.php:79
+#: modules/shortcode-list.php:81
 msgid "Figures"
 msgstr ""
 
-#: modules/shortcode-list.php:80
+#: modules/shortcode-list.php:82
 msgid "The published ones."
 msgstr ""
 
-#: modules/shortcode-list.php:81
+#: modules/shortcode-list.php:83
 msgid "Number of terms in a taxonomy"
 msgstr ""
 
-#: modules/shortcode-list.php:81
+#: modules/shortcode-list.php:83
 msgid "How many categories, tags or terms of your own taxonomies there are."
 msgstr ""
 
-#: modules/shortcode-list.php:81
+#: modules/shortcode-list.php:83
 msgid "Count also those without entries"
 msgstr ""
 
-#: modules/shortcode-list.php:82
+#: modules/shortcode-list.php:84
 msgid "Number of entries of a term"
 msgstr ""
 
-#: modules/shortcode-list.php:82
+#: modules/shortcode-list.php:84
 msgid "How many entries a category, a tag or another term has."
 msgstr ""
 
-#: modules/shortcode-list.php:82
+#: modules/shortcode-list.php:84
 msgid "Name of the term"
 msgstr ""
 
-#: modules/shortcode-list.php:83
+#: modules/shortcode-list.php:85
 msgid "Number of categories"
 msgstr ""
 
-#: modules/shortcode-list.php:83
+#: modules/shortcode-list.php:85
 msgid "Those with entries."
 msgstr ""
 
-#: modules/shortcode-list.php:84
-msgid "Number of comments"
-msgstr ""
-
-#: modules/shortcode-list.php:85
+#: modules/shortcode-list.php:87
 msgid "Number of files"
 msgstr ""
 
-#: modules/shortcode-list.php:85
+#: modules/shortcode-list.php:87
 msgid "Files in the media library."
 msgstr ""
 
-#: modules/shortcode-list.php:85
+#: modules/shortcode-list.php:87
 msgid "Videos"
 msgstr ""
 
-#: modules/shortcode-list.php:85
+#: modules/shortcode-list.php:87
 msgid "Audio"
 msgstr ""
 
-#: modules/shortcode-list.php:86
-msgid "Number of authors"
-msgstr ""
-
-#: modules/shortcode-list.php:86
+#: modules/shortcode-list.php:88
 msgid "People with at least one published post."
 msgstr ""
 
-#: modules/shortcode-list.php:87
+#: modules/shortcode-list.php:89
 msgid "Number of users"
 msgstr ""
 
-#: modules/shortcode-list.php:87
+#: modules/shortcode-list.php:89
 msgid "Everyone with an account on the site."
 msgstr ""
 
-#: modules/shortcode-list.php:88
+#: modules/shortcode-list.php:90
 msgid "Total views"
 msgstr ""
 
-#: modules/shortcode-list.php:88
+#: modules/shortcode-list.php:90
 msgid "The views of all the entries together."
 msgstr ""
 
-#: modules/shortcode-list.php:90
+#: modules/shortcode-list.php:92
 msgid "The entry"
 msgstr ""
 
-#: modules/shortcode-list.php:91
+#: modules/shortcode-list.php:93
 msgid "Views of an entry"
 msgstr ""
 
-#: modules/shortcode-list.php:93
+#: modules/shortcode-list.php:94
+msgid "Buttons to vote an entry"
+msgstr ""
+
+#: modules/shortcode-list.php:96
 msgid "Title of an entry"
 msgstr ""
 
-#: modules/shortcode-list.php:93
 #: modules/shortcode-list.php:96
+#: modules/shortcode-list.php:99
 msgid "With a link"
 msgstr ""
 
-#: modules/shortcode-list.php:94
+#: modules/shortcode-list.php:97
 msgid "Publication date"
 msgstr ""
 
-#: modules/shortcode-list.php:95
+#: modules/shortcode-list.php:98
 msgid "Date of its last change"
 msgstr ""
 
-#: modules/shortcode-list.php:97
+#: modules/shortcode-list.php:100
 msgid "Categories, tags or other terms"
 msgstr ""
 
-#: modules/shortcode-list.php:97
+#: modules/shortcode-list.php:100
 msgid "Those of the entry, with links."
 msgstr ""
 
-#: modules/shortcode-list.php:98
+#: modules/shortcode-list.php:101
 msgid "Number of comments of an entry"
 msgstr ""
 
-#: modules/shortcode-list.php:100
+#: modules/shortcode-list.php:103
 msgid "Lists"
-msgstr ""
-
-#: modules/shortcode-list.php:101
-msgid "Latest posts"
-msgstr ""
-
-#: modules/shortcode-list.php:101
-#: modules/shortcode-list.php:102
-#: modules/shortcode-list.php:103
-msgid "A simple list of links."
-msgstr ""
-
-#: modules/shortcode-list.php:102
-msgid "Recently updated posts"
-msgstr ""
-
-#: modules/shortcode-list.php:103
-msgid "Most viewed posts"
-msgstr ""
-
-#: modules/shortcode-list.php:104
-msgid "Random posts"
-msgstr ""
-
-#: modules/shortcode-list.php:104
-msgid "They change on each visit, unless the page is cached."
 msgstr ""
 
 #: modules/shortcode-list.php:105
@@ -1450,43 +2047,84 @@ msgstr ""
 msgid "Empty to show all."
 msgstr ""
 
-#: modules/shortcode-list.php:127
+#: modules/shortcode-list.php:235
+msgid "Back to shortcodes"
+msgstr ""
+
+#: modules/shortcode-list.php:242
 #: modules/taxonomies-field.php:42
 msgid "Search"
 msgstr ""
 
-#: modules/shortcode-list.php:144
-#: modules/shortcode-list.php:170
-msgid "Choose"
-msgstr ""
-
-#: modules/shortcode-list.php:160
+#: modules/shortcode-list.php:243
 msgid "No shortcode matches your search."
 msgstr ""
 
-#: modules/shortcode-list.php:170
-msgid "Copied"
+#: modules/shortcode-list.php:253
+msgid "Copied:"
 msgstr ""
 
-#: modules/shortcode-list.php:170
+#: modules/shortcode-list.php:253
 msgid "Copy it from here:"
 msgstr ""
 
-#: modules/shortcode-list.php:186
-msgid "Choose one, adjust its options and copy it to paste it in any entry, page or text widget. In the classic editor, the “Insert shortcode” button does it for you."
+#: modules/shortcode-list.php:253
+msgid "Remove"
 msgstr ""
 
-#: modules/shortcode-list.php:187
+#: modules/shortcode-list.php:253
+msgid "Nothing found."
+msgstr ""
+
+#: modules/shortcode-list.php:283
+msgid "Press one to copy it, and paste it in any entry, page or text widget. In the classic editor, the “Insert shortcode” button writes it for you."
+msgstr ""
+
+#: modules/shortcode-list.php:284
 msgid "Copy"
 msgstr ""
 
-#: modules/shortcode-list.php:197
-#: modules/shortcode-list.php:210
+#: modules/shortcode-list.php:294
+#: modules/shortcode-list.php:307
 msgid "Insert shortcode"
 msgstr ""
 
-#: modules/shortcode-list.php:211
+#: modules/shortcode-list.php:308
 msgid "Insert"
+msgstr ""
+
+#: modules/slider.php:16
+msgid "Strip that scrolls sideways"
+msgstr ""
+
+#: modules/slider.php:17
+msgid "One image at a time, with arrows"
+msgstr ""
+
+#: modules/slider.php:18
+msgid "One image at a time, fading into the next"
+msgstr ""
+
+#: modules/slider.php:19
+msgid "One large image, with thumbnails to choose"
+msgstr ""
+
+#: modules/slider.php:20
+msgid "Several images at once"
+msgstr ""
+
+#: modules/slider.php:21
+msgid "Before and after: two images and a line to move"
+msgstr ""
+
+#: modules/slider.php:69
+msgid "How much of each image is seen"
+msgstr ""
+
+#. translators: 1: number of the image, 2: number of images.
+#: modules/slider.php:84
+#, php-format
+msgid "Image %1$d of %2$d"
 msgstr ""
 
 #: modules/svg.php:72
@@ -1808,6 +2446,90 @@ msgstr ""
 msgid "← Back to %s"
 msgstr ""
 
+#: modules/thumbnails.php:22
+msgid "The file does not exist."
+msgstr ""
+
+#: modules/thumbnails.php:48
+msgid "The image could not be read."
+msgstr ""
+
+#. translators: 1: images done, 2: total of images.
+#: modules/thumbnails.php:164
+#, php-format
+msgid "%1$s of %2$s images"
+msgstr ""
+
+#: modules/thumbnails.php:166
+msgid "Working. Keep this page open: it moves on by itself. If you close it, you can continue later."
+msgstr ""
+
+#: modules/thumbnails.php:168
+msgid "Stopped. You can continue where it was."
+msgstr ""
+
+#: modules/thumbnails.php:170
+msgid "Finished."
+msgstr ""
+
+#. translators: %s: number of images.
+#: modules/thumbnails.php:174
+#, php-format
+msgid "%s image could not be done"
+msgid_plural "%s images could not be done"
+msgstr[0] ""
+msgstr[1] ""
+
+#: modules/thumbnails.php:181
+msgid "Stop"
+msgstr ""
+
+#: modules/thumbnails.php:181
+msgid "Stop after the images being done now"
+msgstr ""
+
+#: modules/thumbnails.php:185
+msgid "Continue"
+msgstr ""
+
+#: modules/thumbnails.php:185
+msgid "Continue with the next image"
+msgstr ""
+
+#: modules/thumbnails.php:188
+msgid "Creates again the sizes of your images, for example after changing the theme. Your original images are not touched."
+msgstr ""
+
+#: modules/thumbnails.php:191
+msgid "What to do"
+msgstr ""
+
+#: modules/thumbnails.php:191
+msgid "Create only the sizes that are missing (faster)"
+msgstr ""
+
+#: modules/thumbnails.php:192
+msgid "Create all the sizes again"
+msgstr ""
+
+#: modules/thumbnails.php:193
+msgid "Start"
+msgstr ""
+
+#: modules/thumbnails.php:194
+msgid "To do only some images, select them in the list of the media library and choose “Regenerate thumbnails” in the bulk actions."
+msgstr ""
+
+#: modules/thumbnails.php:194
+msgid "Go to the media library"
+msgstr ""
+
+#. translators: 1: number of images done, 2: number of images that failed.
+#: modules/thumbnails.php:222
+#, php-format
+msgid "Images regenerated: %1$d. Not possible: %2$d."
+msgstr ""
+
 #: modules/toc.php:153
 msgid "A list with the headings of the entry."
 msgstr ""
@@ -1830,8 +2552,90 @@ msgstr ""
 msgid "Posts with a new image: %d."
 msgstr ""
 
-#: modules/video.php:52
+#. translators: %s: address of a site.
+#: modules/video.php:225
+#, php-format
+msgid "Video from %s"
+msgstr ""
+
+#: modules/video.php:238
+msgid "That page does not offer its video to other sites, so only a link is shown. Only you see this notice."
+msgstr ""
+
+#: modules/video.php:260
 msgid "This video has no address."
+msgstr ""
+
+#: modules/votes.php:193
+msgid "Take back your vote"
+msgstr ""
+
+#: modules/votes.php:194
+msgid "I like it"
+msgstr ""
+
+#: modules/votes.php:194
+msgid "Vote in favor"
+msgstr ""
+
+#: modules/votes.php:196
+msgid "I do not like it"
+msgstr ""
+
+#: modules/votes.php:196
+msgid "Vote against"
+msgstr ""
+
+#: modules/votes.php:206
+msgid "Thank you, your vote has been counted."
+msgstr ""
+
+#: modules/votes.php:207
+msgid "You have taken back your vote."
+msgstr ""
+
+#: modules/votes.php:208
+msgid "There have been too many votes from your connection today."
+msgstr ""
+
+#: modules/widget-names.php:16
+msgid "About me"
+msgstr ""
+
+#: modules/widget-names.php:18
+msgid "On this day"
+msgstr ""
+
+#: modules/widget-names.php:19
+msgid "Popular, latest and commented, in tabs"
+msgstr ""
+
+#: modules/widget-names.php:20
+msgid "Mosaic of images"
+msgstr ""
+
+#: modules/widget-names.php:21
+msgid "Archive by year"
+msgstr ""
+
+#: modules/widget-names.php:22
+msgid "The site in figures"
+msgstr ""
+
+#: modules/widget-names.php:23
+msgid "Countdown"
+msgstr ""
+
+#: modules/widget-names.php:24
+msgid "Latest comments with picture"
+msgstr ""
+
+#: modules/widget-names.php:25
+msgid "Readers who comment the most"
+msgstr ""
+
+#: modules/widget-names.php:28
+msgid "Recommended links"
 msgstr ""
 
 #: modules/widget-visibility.php:17
@@ -1952,8 +2756,4 @@ msgstr ""
 
 #: modules/widget-visibility.php:193
 msgid "Other screens"
-msgstr ""
-
-#: templates/teaser-loop.php:13
-msgid "No entries found."
 msgstr ""

@@ -1,35 +1,144 @@
-/* Pocket Knife: settings page. */
-.pknife-settings form { max-width: 60em; }
-.pknife-settings h2 { margin: 2em 0 .75em; }
-.pknife-card { margin: 0 0 .75em; padding: 1em 1.25em; background: #fff; border: 1px solid #c3c4c7; border-radius: 4px; }
-.pknife-card > p { margin: .4em 0 0 3.5em; color: #50575e; }
-.pknife-switch { display: flex; align-items: center; gap: .75em; font-size: 14px; }
-.pknife-switch input[type="checkbox"] { flex: none; appearance: none; position: relative; width: 2.6em; height: 1.4em; margin: 0; border: 0; border-radius: 1em; background: #8c8f94; box-shadow: none; transition: background .15s; }
-.pknife-switch input[type="checkbox"]::before { content: ""; position: absolute; top: .2em; left: .2em; float: none; width: 1em; height: 1em; margin: 0; border-radius: 50%; background: #fff; transition: left .15s; }
-.pknife-switch input[type="checkbox"]:checked { background: #2271b1; }
-.pknife-switch input[type="checkbox"]:checked::before { content: ""; left: 1.4em; width: 1em; height: 1em; margin: 0; }
-.pknife-switch input[type="checkbox"]:focus-visible { outline: 2px solid #2271b1; outline-offset: 2px; }
-.pknife-card details { margin: .6em 0 0 3.5em; }
-.pknife-card summary { width: fit-content; color: #2271b1; cursor: pointer; }
+/* Pocket Knife: settings page, and the window with the shortcodes. */
+.pknife-screen, .pknife-shortcodes {
+	--pknife-blue: #2271b1;
+	--pknife-blue-dark: #135e96;
+	--pknife-blue-soft: #f0f6fc;
+	--pknife-green: #00872b;
+	--pknife-green-light: #1ed14b;
+	--pknife-ink: #1d2327;
+	--pknife-soft: #50575e;
+	--pknife-line: #dcdcde;
+	--pknife-control: #8c8f94;
+	--pknife-paper: #fff;
+	--pknife-page: #f0f0f1;
+}
+
+/* Frame of the page. */
+.settings_page_pocket-knife #wpcontent { padding-left: 0; }
+.pknife-screen { color: var(--pknife-ink); font-size: 14px; }
+.pknife-top { display: flex; align-items: baseline; gap: .75rem; padding: 1.25rem 2rem; background: var(--pknife-blue-dark); color: #fff; }
+.pknife-top h1 { margin: 0; padding: 0; color: #fff; font-size: 1.5rem; font-weight: 700; line-height: 1.3; }
+.pknife-version { color: #fff; font-size: .8125rem; }
+.pknife-nav { padding: 1rem 2rem; background: var(--pknife-paper); border-bottom: 1px solid var(--pknife-line); }
+.pknife-nav ul { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0; }
+.pknife-nav li { margin: 0; }
+.pknife-nav a { display: flex; align-items: center; gap: .4rem; padding: .55rem .9rem; border: 1px solid var(--pknife-blue); border-radius: 6px; background: var(--pknife-paper); color: var(--pknife-blue); font-weight: 600; text-decoration: none; }
+.pknife-nav a:hover { background: var(--pknife-blue-soft); color: var(--pknife-blue-dark); }
+.pknife-nav a[aria-current] { border-color: var(--pknife-blue); background: var(--pknife-blue); color: #fff; }
+.pknife-nav a:focus-visible { outline: 2px solid var(--pknife-blue); outline-offset: 2px; box-shadow: none; }
+.pknife-body { max-width: 62rem; padding: 1.5rem 2rem; }
+.pknife-body > .notice, .pknife-body > .wp-header-end + .notice { margin: 0 0 1.5rem; }
+.pknife-intro { margin: 0 0 1.25rem; color: var(--pknife-soft); font-size: 14px; }
+.pknife-panel { margin: 0 0 1.5rem; overflow: clip; border: 1px solid var(--pknife-line); border-radius: 8px; background: var(--pknife-paper); box-shadow: 0 1px 3px rgba(0, 0, 0, .06); }
+.pknife-panel > h2 { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin: 0; padding: 1rem 1.5rem; border-bottom: 1px solid var(--pknife-line); background: var(--pknife-blue-soft); color: var(--pknife-ink); font-size: 1.125rem; line-height: 1.4; }
+.pknife-count { color: var(--pknife-soft); font-size: .8125rem; font-weight: 400; }
+.pknife-panel-tab { padding: 1.5rem; }
+.pknife-panel-tab > h2 { margin: -1.5rem -1.5rem 1rem; }
+.pknife-panel-tab > h2 ~ h2 { margin-top: 1.5rem; border-top: 1px solid var(--pknife-line); }
+.pknife-panel-tab > .wrap { margin: 0; }
+
+/* Each function. */
+.pknife-card { display: grid; grid-template-columns: 2.5rem minmax(0, 1fr); column-gap: 1rem; padding: 1.25rem 1.5rem; }
+.pknife-card + .pknife-card { border-top: 1px solid var(--pknife-line); }
+.pknife-card > * { grid-column: 2; }
+.pknife-card > .pknife-icon { grid-row: 1 / span 2; grid-column: 1; display: grid; place-content: center; width: 2.5rem; height: 2.5rem; border-radius: 8px; background: var(--pknife-page); color: var(--pknife-soft); font-size: 20px; }
+.pknife-card:has(.pknife-switch input:checked) > .pknife-icon { background: var(--pknife-blue-soft); color: var(--pknife-blue); }
+.pknife-card > p { max-width: 44rem; margin: .3rem 0 0; color: var(--pknife-soft); font-size: 13px; line-height: 1.55; }
+.pknife-switch { display: flex; align-items: center; justify-content: space-between; gap: 1rem; font-size: 15px; }
+.pknife-switch input[type="checkbox"] { flex: none; appearance: none; position: relative; width: 3rem; height: 1.625rem; margin: 0; border: 1px solid #6c7178; border-radius: 1rem; background: #787c82; box-shadow: inset 0 1px 3px rgba(0, 0, 0, .35); cursor: pointer; transition: background .15s, box-shadow .15s; }
+.pknife-switch input[type="checkbox"]::before { content: ""; position: absolute; top: 2px; left: 2px; float: none; width: 1.25rem; height: 1.25rem; margin: 0; border-radius: 50%; background: linear-gradient(#fff, #dcdcde); box-shadow: 0 1px 2px rgba(0, 0, 0, .4); transition: left .15s; }
+.pknife-switch input[type="checkbox"]:checked { border-color: #006b22; background: linear-gradient(var(--pknife-green), #00a32a); box-shadow: inset 0 1px 2px rgba(0, 0, 0, .25), 0 0 4px var(--pknife-green-light), 0 0 12px rgba(30, 209, 75, .65); }
+.pknife-switch input[type="checkbox"]:checked::before { content: ""; left: calc(100% - 1.25rem - 2px); width: 1.25rem; height: 1.25rem; margin: 0; }
+.pknife-switch input[type="checkbox"]:focus-visible { outline: 2px solid var(--pknife-blue); outline-offset: 3px; }
+.pknife-card details { margin: .6rem 0 0; }
+.pknife-card summary { width: fit-content; color: var(--pknife-blue); font-weight: 600; cursor: pointer; }
+.pknife-card summary:hover { color: var(--pknife-blue-dark); text-decoration: underline; }
 .pknife-card:has(.pknife-switch input:not(:checked)) details { display: none; }
-.pknife-field { margin: 1em 0 0; padding: 0; border: 0; }
-.pknife-field legend, .pknife-label { display: block; margin-bottom: .35em; padding: 0; font-weight: 600; }
-.pknife-option { display: block; margin: .3em 0; }
+.pknife-card > details[open] { padding-bottom: .5rem; }
 .pknife-card .pknife-warning { color: #8a2424; }
-.pknife-save { position: sticky; bottom: 0; padding: 1em 0; background: #f0f0f1; }
-@media (prefers-reduced-motion: reduce) { .pknife-switch input, .pknife-switch input::before { transition: none !important; } }
 
-.pknife-card details.pknife-taxonomy { margin: .75em 0 0; padding: .75em 1em; border: 1px solid #c3c4c7; border-radius: 4px; }
-.pknife-taxonomy details { margin-left: 0; }
+/* Fields: the name on the left, the control on the right. */
+.pknife-field { display: grid; grid-template-columns: minmax(0, 1fr); gap: .35rem 1.5rem; margin: 1rem 0 0; padding: 1rem 0 0; border: 0; border-top: 1px solid var(--pknife-line); }
+.pknife-field legend, .pknife-label { padding: 0; font-weight: 600; }
+fieldset.pknife-field { display: block; }
+fieldset.pknife-field legend { float: left; width: 100%; margin-bottom: .5rem; }
+fieldset.pknife-field legend + * { clear: both; }
+.pknife-field .description { margin: .35rem 0 0; }
+.pknife-option { display: block; margin: .4rem 0; }
+.pknife-field input[type="number"].small-text { width: 6rem; }
+.pknife-field input:not([type="checkbox"], [type="radio"], [type="color"], [type="range"]), .pknife-field select { max-width: 100%; min-height: 2.25rem; }
+.pknife-save { position: sticky; bottom: 0; z-index: 2; padding: 1rem 0; background: var(--pknife-page); }
+.pknife-screen .button-primary { min-height: 2.5rem; padding: 0 1.25rem; border-radius: 6px; font-weight: 600; }
+.pknife-card details.pknife-taxonomy { margin: .75rem 0 0; padding: .75rem 1rem; border: 1px solid var(--pknife-line); border-radius: 6px; }
+.pknife-screen table.widefat { border-radius: 6px; }
 
-/* List of shortcodes: page and window. */
-.pknife-shortcodes { max-width: 50em; }
-dialog.pknife-shortcodes { box-sizing: border-box; width: min(50em, 94vw); max-height: 86vh; padding: 0 1.5em 1.5em; overflow: auto; border: 0; border-radius: 6px; box-shadow: 0 5px 30px rgba(0, 0, 0, .4); }
+/* Designs: a button with a drawing for each one. */
+.pknife-designs { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(9.5rem, 100%), 1fr)); gap: .75rem; }
+.pknife-design { position: relative; display: flex; flex-direction: column; gap: .5rem; padding: .6rem; border: 1px solid var(--pknife-control); border-radius: 8px; background: var(--pknife-paper); font-size: 13px; line-height: 1.35; text-align: center; cursor: pointer; }
+.pknife-design:hover { border-color: var(--pknife-blue); background: var(--pknife-blue-soft); }
+.pknife-design input[type="radio"] { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.pknife-design:has(input:checked) { border-color: var(--pknife-blue); background: var(--pknife-blue-soft); box-shadow: 0 0 0 2px var(--pknife-blue); font-weight: 600; }
+.pknife-design:has(input:focus-visible) { outline: 2px solid var(--pknife-blue); outline-offset: 4px; }
+.pknife-sketch { display: block; width: 100%; height: auto; border: 1px solid var(--pknife-line); border-radius: 4px; background: #fff; }
+.pknife-sketch .image { fill: #b8d6ee; }
+.pknife-sketch .land { fill: #72aee6; }
+.pknife-sketch .sun { fill: #fff; }
+.pknife-sketch .faded { fill: #e3e6e9; }
+.pknife-sketch .faded + .land { fill: #b4b9be; }
+.pknife-sketch .chosen { stroke: #0a4b78; stroke-width: 2; }
+.pknife-sketch .title { fill: #0a4b78; }
+.pknife-sketch .line { fill: #b4b9be; }
+.pknife-sketch .rule { fill: #dcdcde; }
+.pknife-sketch .over { fill: #fff; }
+.pknife-sketch .card { fill: #fff; stroke: #b4b9be; }
+.pknife-sketch .sign { fill: none; stroke: #fff; stroke-width: 1.5; }
+.pknife-sketch text { fill: #fff; font: 700 8px system-ui, sans-serif; text-anchor: middle; }
+
+/* Shortcodes: page and window. */
+.pknife-sc [hidden], .pknife-sc[hidden], .pknife-sc-all[hidden], .pknife-sc-all [hidden], .pknife-terms [hidden] { display: none; }
+dialog.pknife-shortcodes { box-sizing: border-box; width: min(62rem, 94vw); height: min(48rem, 88vh); padding: 0 1.5rem 1.5rem; overflow: auto; border: 0; border-radius: 8px; background: var(--pknife-paper); color: var(--pknife-ink); box-shadow: 0 5px 30px rgba(0, 0, 0, .4); }
 dialog.pknife-shortcodes::backdrop { background: rgba(0, 0, 0, .6); }
-.pknife-sc-head { position: sticky; top: 0; z-index: 1; display: flex; align-items: center; justify-content: space-between; padding: 1em 0; background: #fff; border-bottom: 1px solid #dcdcde; }
-.pknife-sc-head h1 { margin: 0; padding: 0; font-size: 1.4em; }
-.pknife-shortcodes h2 { margin: 1.5em 0 .5em; padding: 0; font-size: 1.1em; }
-.pknife-sc { margin: 0 0 .4em; padding: .6em .9em; background: #fff; border: 1px solid #c3c4c7; border-radius: 4px; }
-.pknife-sc summary { cursor: pointer; }
-.pknife-sc-text { display: block; margin: .25em 0 0 1em; color: #50575e; }
+.pknife-sc-head { position: sticky; top: 0; z-index: 3; display: flex; align-items: center; justify-content: space-between; margin: 0 -1.5rem; padding: 1rem 1.5rem; background: var(--pknife-blue-dark); color: #fff; }
+.pknife-sc-head h1 { margin: 0; padding: 0; color: #fff; font-size: 1.25rem; }
+.pknife-sc-find { display: flex; align-items: center; gap: .75rem; margin: 1rem 0; }
+.pknife-sc-find label { font-weight: 600; }
+.pknife-sc-find input { flex: 1; max-width: 25rem; }
+.pknife-sc-group h2 { margin: 1.5rem 0 .75rem; padding: 0; font-size: 1rem; line-height: 1.4; }
+.pknife-sc-group ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(7.5rem, 100%), 1fr)); gap: .75rem; margin: 0; }
+.pknife-sc-group li { margin: 0; }
+.pknife-sc-tile { display: flex; flex-direction: column; align-items: center; gap: .35rem; box-sizing: border-box; width: 100%; height: 100%; min-height: 8rem; padding: 1rem .6rem .75rem; border: 1px solid var(--pknife-control); border-radius: 8px; background: var(--pknife-paper); color: var(--pknife-ink); font: inherit; font-size: 13px; line-height: 1.35; text-align: center; cursor: pointer; }
+.pknife-sc-tile .dashicons { width: 32px; height: 32px; color: var(--pknife-blue); font-size: 32px; }
+.pknife-sc-tile code { margin-top: auto; padding: 0; background: none; color: var(--pknife-soft); font-size: 11px; overflow-wrap: anywhere; }
+.pknife-sc-tile:is(:hover, :focus-visible) { border-color: var(--pknife-blue); background: var(--pknife-blue-soft); box-shadow: 0 2px 8px rgba(34, 113, 177, .25); }
+.pknife-sc-tile:focus-visible { outline: 2px solid var(--pknife-blue); outline-offset: 2px; }
+.pknife-sc > h2 { display: flex; align-items: center; gap: .5rem; margin: 1rem 0 .5rem; padding: 0; font-size: 1.25rem; }
+.pknife-sc > h2:focus { outline: none; }
+.pknife-sc > h2 .dashicons { width: 28px; height: 28px; color: var(--pknife-blue); font-size: 28px; }
+.pknife-sc-end { margin: 1.25rem 0 0; padding-top: 1.25rem; border-top: 1px solid var(--pknife-line); }
+.pknife-sc-done:not(:empty) { position: sticky; top: 2.5rem; z-index: 1; margin: 1rem 0; padding: .75rem 1rem; border-left: 4px solid var(--pknife-green); background: #edfaef; color: var(--pknife-ink); }
 .pknife-sc-open .dashicons { width: 18px; height: 18px; margin-top: -2px; font-size: 18px; vertical-align: middle; }
+
+.pknife-terms { position: relative; max-width: 25rem; }
+.pknife-terms-chosen { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0; }
+.pknife-terms-chosen:not(:empty) { margin-bottom: .5rem; }
+.pknife-terms-chosen li { display: flex; align-items: center; margin: 0; padding-left: .6rem; border: 1px solid var(--pknife-blue); border-radius: 1rem; background: var(--pknife-blue-soft); color: var(--pknife-ink); }
+.pknife-terms-chosen button { width: 1.75rem; height: 1.75rem; padding: 0; border: 0; border-radius: 50%; background: transparent; color: var(--pknife-blue-dark); font-size: 1.1rem; line-height: 1; cursor: pointer; }
+.pknife-terms-chosen button:is(:hover, :focus-visible) { background: var(--pknife-blue); color: #fff; }
+.pknife-terms-list { position: absolute; right: 0; left: 0; z-index: 2; max-height: 15rem; margin: 2px 0 0; overflow: auto; border: 1px solid var(--pknife-control); border-radius: 4px; background: var(--pknife-paper); color: var(--pknife-ink); box-shadow: 0 4px 12px rgba(0, 0, 0, .2); }
+.pknife-terms-list li { margin: 0; padding: .5rem .75rem; }
+.pknife-terms-list [role="option"] { cursor: pointer; }
+.pknife-terms-list [role="option"]:hover { background: var(--pknife-blue-soft); color: var(--pknife-ink); }
+.pknife-terms-list [aria-selected="true"] { background: var(--pknife-blue); color: #fff; }
+
+@media (min-width: 50em) {
+	.pknife-field:has(> .pknife-label) { grid-template-columns: 14rem minmax(0, 1fr); }
+	.pknife-field > .description { grid-column: 2; }
+}
+@media (max-width: 50em) {
+	.pknife-top, .pknife-nav, .pknife-body { padding-right: 1rem; padding-left: 1rem; }
+	.pknife-card { padding: 1rem; }
+}
+@media (prefers-reduced-motion: reduce) { .pknife-switch input, .pknife-switch input::before { transition: none !important; } }
+.pknife-sc-head .pknife-sc-close, .pknife-sc-head .pknife-sc-close:is(:hover, :focus) { border-color: #fff; background: #fff; color: var(--pknife-blue-dark); }
+.pknife-sc-head .pknife-sc-close:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+.pknife-terms input.regular-text { box-sizing: border-box; width: 100%; }
